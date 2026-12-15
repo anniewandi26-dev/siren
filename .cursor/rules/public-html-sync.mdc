@@ -10,7 +10,8 @@ alwaysApply: true
 1. **公网 = GitHub Pages**（稳定域名，不要再用 Cloudflare quick tunnel 当主公网）。
 2. **当前公网（保持）**：`https://anniewandi26-dev.github.io/siren/`
 3. **每次改完代码必须**：
- - `git push` 到 `main`（Actions 会自动 `GITHUB_PAGES=1` 构建并发布）
+ - `GITHUB_PAGES=1` 构建 → 把 `dist/` 推到 `gh-pages` 分支（Pages 源）
+ - 源码推 `main`；公网看 `https://anniewandi26-dev.github.io/siren/`
  - 运行 `npm run export:html` → 桌面 `C:\Users\User\Desktop\SIREN.html`
 4. 只有用户明确要求换托管时，才改公网地址，并立刻把**新链接**发给用户。
 5. 回复里附上当前公网链接 + HTML 已更新。

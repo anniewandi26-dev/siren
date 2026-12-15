@@ -60,8 +60,8 @@ alwaysApply: true
 ## 公网 + HTML（每次改完必做）
 - **公网 = GitHub Pages**（稳定域名）
 - 当前公网：`https://anniewandi26-dev.github.io/siren/`
-- 每次改代码：`git push` main（Actions 自动发布）+ `npm run export:html` → `C:\Users\User\Desktop\SIREN.html`
-- 构建 Pages 时设 `GITHUB_PAGES=1`（`base: /siren/`）
+- 每次改代码：`GITHUB_PAGES=1` 构建并推 `gh-pages` + `npm run export:html` → `C:\Users\User\Desktop\SIREN.html`
+- 构建 Pages 时设 `GITHUB_PAGES=1`（`base: /siren/`）；源码在 `main`
 
 ## 代码锚点
 - `src/lib/siteTiming.ts`

@@ -1,0 +1,71 @@
+---
+description: SIREN locked product snapshot — never regress without explicit user ask
+alwaysApply: true
+---
+
+# SIREN — 当前版本全部锁定（永远记住）
+
+用户原话：**Ok保持这样永远记得现在的全部东西设置**
+
+除非用户**当条消息明确要求改**，禁止改掉下列任何一项。
+
+---
+
+## 流程顺序（锁定）
+1. **Safari 门**（非 Apple Safari 必弹，不可关闭）
+2. **18+ 年龄门**（每次打开都要；不持久化同意；无 `?age=1` 跳过）
+3. **5 张制服大图**（一大张一张；不闪；稳着待 → 再换下一张；带电影感特效）
+4. **主页可见**（`homeReady`）后才开始数 **正好 7 秒** → 强制抽奖
+5. 抽奖 3 次、保底、不可 Esc/关；结束后进奖品页
+
+## 抽奖计时（最高优先级）
+> 进入我的主页面才开始计算 7 秒再出抽奖环节
+
+- `SITE_TIMING.LOTTERY_DELAY_MS = 7000`
+- 条件：`ageOk && homeReady && view === 'home' && !lotteryShown`
+- 不从 18+ / 闪图 / Shop 起算；离开主页重置
+
+## 抽奖 UX
+- 3 次；最后一转保底至少一奖；转盘格：产品图+本地化名；未中只有文案
+- `LotteryWheel` 无关闭直到抽完
+
+## 制服 Intro
+- `INTRO_FLASH_LOOKS`：**5** 张制服，全屏一大张
+- `INTRO_FLASH_MS = 2800`；柔和淡入 + 慢推镜 + 光晕/光带/微尘/进度点（**不要闪烁硬切**）
+- 5 张结束后才进主页并允许 7 秒计时
+
+## IP 语言 + 货币
+- 每次打开 IP → locale + currency
+- 手动换语言 → 货币 + `productName()` / `productDesc()` 一起换
+- UI：`t()`；价：`formatPrice()`；禁止写死 RM / 英文商品名
+
+## Safari 门
+- 非 Safari（电脑/微信/Chrome 等）→ 不可关闭弹窗；Safari 里隐藏
+- 文案跟 IP；http/https 都生效
+- 背景：**情趣内衣产品墙**；按钮「使用 Safari 打开」
+- `SafariGate.tsx` + `safariDetect.ts`，挂在 `I18nProvider` 内
+
+## 品牌
+- 全站统一 `BrandMark`：**SIREN**（Bodoni；SI cream / REN rose italic）
+- 成人精品店气质；禁止退化成空 hero / 无聊分栏
+
+## 年龄门两侧
+- 左右展示**真实玩具产品图**（女用棒 / 男用杯等），不是内衣占位
+
+## 商店
+- 商品去重后按分类**分段滚动**（`ShopCatalog`）
+- 搜索 + 分类加大易点
+- 导航：**商店 / 她的 / 他的 / 奖品 / 购买编辑** → **新标签**打开；首页标签不动
+
+## 公网 + HTML（每次改完必做）
+- **公网 = GitHub Pages**（稳定域名）
+- 当前公网：`https://anniewandi26-dev.github.io/siren/`
+- 每次改代码：`git push` main（Actions 自动发布）+ `npm run export:html` → `C:\Users\User\Desktop\SIREN.html`
+- 构建 Pages 时设 `GITHUB_PAGES=1`（`base: /siren/`）
+
+## 代码锚点
+- `src/lib/siteTiming.ts`
+- `src/App.tsx`（age / intro / lottery timer / new-tab CTAs）
+- `src/components/SafariGate.tsx` · `LotteryWheel.tsx` · `ShopCatalog.tsx` · `BrandMark.tsx`
+- `src/i18n/I18nContext.tsx`
+- `.cursor/rules/lottery-timing.mdc` · `ip-i18n-currency.mdc` · `safari-gate.mdc` · `public-html-sync.mdc`

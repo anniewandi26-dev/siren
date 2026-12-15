@@ -1,0 +1,16 @@
+---
+description: Safari preference gate — locked product instruction
+alwaysApply: true
+---
+
+# Safari 打开优先（锁定）
+
+用户要求：
+
+1. 用户打开页面时，若**不是 Apple Safari**（含 iPhone Safari / Mac Safari），必须立刻弹出不可关闭的引导弹窗。
+2. 任意 App 内置浏览器、Chrome、Edge、Firefox、电脑浏览器均需弹窗；仅真实 Safari 不弹。
+3. 弹窗文案强调：用 Safari 打开可更有效操作、彩色观感更好；Safari 打开后网站正常运行且此信息保持隐藏。
+4. 弹窗下方按钮「使用 Safari 浏览器打开」；**无关闭按钮 / Esc / 点遮罩不可关**。
+5. 文案语言跟随 IP / 手动语言（`t('safariGate*')`）；http 与 https 均生效。
+6. 背景为**情趣内衣产品墙**（不是纯黑）。
+7. 实现锚点：`src/components/SafariGate.tsx`、`src/lib/safariDetect.ts`、挂在 `I18nProvider` 内。

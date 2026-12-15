@@ -1,0 +1,17 @@
+---
+description: Always update the same public URL + Desktop HTML after changes
+alwaysApply: true
+---
+
+# 公网 + HTML 同步（锁定）
+
+用户要求：公网以后不管改什么请保持一样，只更新公网页面和 HTML。
+
+1. **公网 = GitHub Pages**（稳定域名，不要再用 Cloudflare quick tunnel 当主公网）。
+2. **当前公网（保持）**：`https://anniewandi26-dev.github.io/siren/`
+3. **每次改完代码必须**：
+ - `git push` 到 `main`（Actions 会自动 `GITHUB_PAGES=1` 构建并发布）
+ - 运行 `npm run export:html` → 桌面 `C:\Users\User\Desktop\SIREN.html`
+4. 只有用户明确要求换托管时，才改公网地址，并立刻把**新链接**发给用户。
+5. 回复里附上当前公网链接 + HTML 已更新。
+6. Vite `base`：本地 `/`；Pages 构建用 `GITHUB_PAGES=1` → `/siren/`。

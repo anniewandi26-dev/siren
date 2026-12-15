@@ -1,0 +1,26 @@
+---
+description: LOCKED FOREVER — 进主页后才数 7 秒再出抽奖
+alwaysApply: true
+---
+
+# 抽奖计时（永远记住，禁止再改错）
+
+用户原话（最高优先级）：
+
+> **进入我的主页面才开始计算 7 秒再出抽奖环节**
+
+## 硬规则
+1. **计时起点** = 用户已经看到**主页面**（首页 Hero + 导航），闪图全部播完之后。
+2. **从这一刻起数满 7 秒**（`SITE_TIMING.LOTTERY_DELAY_MS = 7000`）→ 强制弹出抽奖。
+3. **绝对不要**从这些时刻开始数 7 秒：
+   - 点 18+ / 年龄门
+   - 闪图开始或闪图过程中
+   - Shop / Detail / 其它页
+4. 离开主页则取消计时；再回主页重新从 0 数 7 秒。
+5. **除非用户当条消息明确要求改时间/起点，否则禁止改这条规则。**
+
+## 代码锚点（必须保持）
+- `homeReady === true` 仅在闪图结束后设置
+- 计时 effect 条件：`ageOk && homeReady && view === 'home' && !lotteryShown`
+- `src/lib/siteTiming.ts` → `LOTTERY_DELAY_MS: 7000`
+- `src/App.tsx` lottery timer effect

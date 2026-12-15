@@ -1,0 +1,12 @@
+---
+description: IP drives language, currency, and product title localization
+alwaysApply: true
+---
+
+# IP language + currency + product text (LOCKED)
+
+1. On every page open, detect visitor IP → set **locale** and **currency** together.
+2. When user **manually** changes language, also switch **currency** to that locale’s default currency, and refresh product titles/descriptions via `productName()` / `productDesc()`.
+3. All UI strings use `t()`; product titles use `productName()`; prices use `formatPrice()` (MYR → active currency).
+4. Do not hardcode `RM` / English product labels in UI components.
+5. Never start lottery timer from language/currency work — lottery rule is separate (`lottery-timing.mdc`).

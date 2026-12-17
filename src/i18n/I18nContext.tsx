@@ -48,13 +48,13 @@ export function I18nProvider({ children }: { children: ReactNode }) {
   useEffect(() => {
     let cancelled = false
     ;(async () => {
-      // 每次打开页面：语言 + 货币强制按 IP
+      // 语言仍可按 IP；价格一律美金（用户要求）
       const profile = await detectGeoFromIp()
       if (cancelled) return
       setGeo(profile)
       setCountry(profile.country)
       setLocale(profile.locale)
-      setCurrency(profile.currency)
+      setCurrency('USD')
       setManual(false)
       document.documentElement.lang = profile.locale
       document.documentElement.dir = localeMeta(profile.locale).dir
@@ -88,8 +88,8 @@ export function I18nProvider({ children }: { children: ReactNode }) {
     const meta = localeMeta(code)
     setLocale(code)
     setManual(true)
-    // 手动换语言 → 货币跟着该语言默认货币一起换
-    setCurrency(meta.currency)
+    // 价格固定美金，换语言不改货币
+    setCurrency('USD')
     document.documentElement.lang = code
     document.documentElement.dir = meta.dir
   }, [])
@@ -98,7 +98,7 @@ export function I18nProvider({ children }: { children: ReactNode }) {
     if (geo) {
       const meta = localeMeta(geo.locale)
       setLocale(geo.locale)
-      setCurrency(geo.currency)
+      setCurrency('USD')
       setCountry(geo.country)
       document.documentElement.lang = geo.locale
       document.documentElement.dir = meta.dir

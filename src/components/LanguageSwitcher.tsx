@@ -5,8 +5,7 @@ import { useI18n } from '../i18n/I18nContext'
 type PanelPos = { top: number; left: number; width: number }
 
 export function LanguageSwitcher() {
-  const { locale, currency, country, manual, t, setLocaleManual, resetToIp, locales, ready } =
-    useI18n()
+  const { locale, currency, t, setLocaleManual, locales, ready } = useI18n()
   const [open, setOpen] = useState(false)
   const [pos, setPos] = useState<PanelPos | null>(null)
   const rootRef = useRef<HTMLDivElement>(null)
@@ -102,23 +101,7 @@ export function LanguageSwitcher() {
           >
             <div className="lang-switch-meta">
               <strong>{t('language')}</strong>
-              <span>
-                {ready ? `${t('autoByIp')} · ${country} · ${currency}` : '…'}
-                {manual ? ' · manual' : ''}
-              </span>
-              {manual && (
-                <button
-                  type="button"
-                  className="lang-reset"
-                  onClick={(e) => {
-                    e.stopPropagation()
-                    resetToIp()
-                    setOpen(false)
-                  }}
-                >
-                  IP
-                </button>
-              )}
+              <span>{ready ? `${t('currencyLabel')} · USD` : '…'}</span>
             </div>
             <div className="lang-switch-list">
               {locales.map((l) => (
@@ -139,7 +122,7 @@ export function LanguageSwitcher() {
               ))}
             </div>
             <p className="lang-switch-foot">
-              {current?.native} · {currency}
+              {current?.native} · USD
             </p>
           </div>,
           document.body,

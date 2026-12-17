@@ -236,73 +236,89 @@ export default function App() {
         <div className="age-lang-bar">
           <LanguageSwitcher />
         </div>
-        <div className="age-gate-shell rise">
-          <div className="age-hero-row">
-            <figure className="age-side-product age-anim" style={{ animationDelay: '0.08s' }}>
+
+        {/* Same look photos as living wall — dimmed atmosphere, not new assets */}
+        <div className="age-wall" aria-hidden>
+          {[...AGE_GATE_LOOKS, ...AGE_BANNER_LOOKS].map((look, i) => (
+            <div
+              key={`wall-${look.image}-${i}`}
+              className="age-wall-tile"
+              style={{
+                backgroundImage: `url(${look.image})`,
+                animationDelay: `${(i % 6) * 0.35}s`,
+              }}
+            />
+          ))}
+        </div>
+        <div className="age-veil" aria-hidden />
+        <div className="age-bloom age-bloom--a" aria-hidden />
+        <div className="age-bloom age-bloom--b" aria-hidden />
+
+        <div className="age-gate-shell">
+          <section className="age-stage">
+            <figure className="age-float age-float--her age-anim" style={{ animationDelay: '0.1s' }}>
               <img src={AGE_SIDE_LOOKS[0].image} alt={AGE_SIDE_LOOKS[0].name} />
               <figcaption>{AGE_SIDE_LOOKS[0].name}</figcaption>
             </figure>
 
-            <div className="age-panel age-panel-top age-anim" style={{ animationDelay: '0.16s' }}>
+            <div className="age-invite age-anim" style={{ animationDelay: '0.18s' }}>
+              <p className="age-invite-kicker">{t('ageKicker')}</p>
               <BrandMark variant="panel" as="div" />
               <h3>{t('ageEnterTitle')}</h3>
               <p>{t('ageEnterBody')}</p>
-              <div className="age-actions">
-                <button
-                  className="btn btn-primary age-enter-btn"
-                  type="button"
-                  onClick={() => {
-                    // Session-only unlock — never write to localStorage/sessionStorage
-                    clearAgeConsent()
-                    clearLotteryTimer()
-                    homeVisibleAtRef.current = null
-                    setAgeOk(true)
-                    setIntroIndex(0)
-                    setHomeReady(false)
-                    setIntroPlaying(true)
-                    setLotteryOpen(false)
-                    setLotteryShown(false)
-                    setView('home')
-                  }}
-                >
-                  {t('ageEnterBtn')}
-                </button>
-              </div>
+              <button
+                className="btn btn-primary age-enter-btn"
+                type="button"
+                onClick={() => {
+                  clearAgeConsent()
+                  clearLotteryTimer()
+                  homeVisibleAtRef.current = null
+                  setAgeOk(true)
+                  setIntroIndex(0)
+                  setHomeReady(false)
+                  setIntroPlaying(true)
+                  setLotteryOpen(false)
+                  setLotteryShown(false)
+                  setView('home')
+                }}
+              >
+                {t('ageEnterBtn')}
+              </button>
             </div>
 
-            <figure className="age-side-product age-anim" style={{ animationDelay: '0.24s' }}>
+            <figure className="age-float age-float--him age-anim" style={{ animationDelay: '0.26s' }}>
               <img src={AGE_SIDE_LOOKS[1].image} alt={AGE_SIDE_LOOKS[1].name} />
               <figcaption>{AGE_SIDE_LOOKS[1].name}</figcaption>
             </figure>
-          </div>
+          </section>
 
-          <div className="age-looks" aria-label="Uniform model looks">
+          <section className="age-runway" aria-label="Uniform model looks">
             {AGE_GATE_LOOKS.map((look, i) => (
               <figure
                 key={look.image}
-                className="age-look age-anim"
-                style={{ animationDelay: `${0.28 + i * 0.07}s` }}
+                className={`age-runway-shot age-runway-shot--${(i % 4) + 1} age-anim`}
+                style={{ animationDelay: `${0.32 + i * 0.06}s` }}
               >
                 <img src={look.image} alt={look.name} />
                 <figcaption>{look.name}</figcaption>
               </figure>
             ))}
-          </div>
+          </section>
 
-          <div className="age-banner" aria-label="Featured products">
+          <section className="age-film" aria-label="Featured products">
             {AGE_BANNER_LOOKS.map((look, i) => (
               <figure
                 key={look.image}
-                className="age-banner-item age-anim"
-                style={{ animationDelay: `${0.9 + i * 0.08}s` }}
+                className="age-film-frame age-anim"
+                style={{ animationDelay: `${0.85 + i * 0.07}s` }}
               >
                 <img src={look.image} alt={look.name} />
                 <figcaption>{look.name}</figcaption>
               </figure>
             ))}
-          </div>
+          </section>
 
-          <div className="age-gate-intro">
+          <div className="age-gate-intro age-anim" style={{ animationDelay: '1.1s' }}>
             <p className="age-kicker">{t('ageKicker')}</p>
             <h2>{t('ageStoryTitle')}</h2>
             <article className="age-story">

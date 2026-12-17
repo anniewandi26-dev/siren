@@ -1,3 +1,6 @@
+/** TEMP: set true to restore 幸运抽奖强制弹窗（用户要求暂时拿掉） */
+export const LOTTERY_ENABLED = false
+
 /** Keep these timings stable — do not change unless the user explicitly asks. */
 export const SITE_TIMING = {
   /**

@@ -20,7 +20,7 @@ import type { MessageKey } from './i18n/messages'
 import { clearAgeConsent, enforceAgeGateOnEveryVisit } from './lib/ageGate'
 import { assetUrl } from './lib/assetUrl'
 import { openInNewTab, parseRoute, type RouteTarget } from './lib/siteRoutes'
-import { SITE_TIMING } from './lib/siteTiming'
+import { LOTTERY_ENABLED, SITE_TIMING } from './lib/siteTiming'
 
 type View = 'home' | 'shop' | 'detail'
 
@@ -131,7 +131,15 @@ export default function App() {
   }, [wonPrizes])
 
   // LOCKED FOREVER: 进入主页面才开始数 7 秒 → 再出抽奖。不从 18+ / 闪图起算。
+  // TEMP: LOTTERY_ENABLED=false 时整段不跑（用户要求暂时拿掉幸运抽奖）。
   useEffect(() => {
+    if (!LOTTERY_ENABLED) {
+      clearLotteryTimer()
+      homeVisibleAtRef.current = null
+      setLotteryOpen(false)
+      return
+    }
+
     const onMainHome = ageOk && homeReady && view === 'home' && !lotteryShown
 
     if (!onMainHome) {
@@ -353,26 +361,28 @@ export default function App() {
 
   return (
     <>
-      <LotteryWheel
-        open={lotteryOpen}
-        products={products}
-        onClose={() => {
-          // 仅抽完后从「进入奖品页」调用，不允许主动关掉
-          setLotteryOpen(false)
-        }}
-        onOpenPrizes={() => setPrizeOpen(true)}
-        onWinProduct={(prize) => {
-          setWonPrizes((list) => [
-            {
-              key: `${prize.product.id}-${Date.now()}`,
-              product: prize.product,
-              image: prize.image,
-              claimed: false,
-            },
-            ...list,
-          ])
-        }}
-      />
+      {LOTTERY_ENABLED ? (
+        <LotteryWheel
+          open={lotteryOpen}
+          products={products}
+          onClose={() => {
+            // 仅抽完后从「进入奖品页」调用，不允许主动关掉
+            setLotteryOpen(false)
+          }}
+          onOpenPrizes={() => setPrizeOpen(true)}
+          onWinProduct={(prize) => {
+            setWonPrizes((list) => [
+              {
+                key: `${prize.product.id}-${Date.now()}`,
+                product: prize.product,
+                image: prize.image,
+                claimed: false,
+              },
+              ...list,
+            ])
+          }}
+        />
+      ) : null}
 
       <PrizeClaim
         open={prizeOpen}

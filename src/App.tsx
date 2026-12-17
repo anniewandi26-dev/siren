@@ -20,7 +20,7 @@ import { useI18n } from './i18n/I18nContext'
 import type { MessageKey } from './i18n/messages'
 import { clearAgeConsent, enforceAgeGateOnEveryVisit } from './lib/ageGate'
 import { assetUrl } from './lib/assetUrl'
-import { openInNewTab, parseRoute, type RouteTarget } from './lib/siteRoutes'
+import { parseRoute, type RouteTarget } from './lib/siteRoutes'
 import { LOTTERY_ENABLED, SITE_TIMING } from './lib/siteTiming'
 
 type View = 'home' | 'shop' | 'detail'
@@ -206,20 +206,15 @@ export default function App() {
 
   const goShop = (cat?: string) => {
     if (cat) setCategory(cat)
+    else setCategory('All')
     setView('shop')
     setMenuOpen(false)
     window.scrollTo({ top: 0, behavior: 'smooth' })
   }
 
-  /** Marked CTAs: new browser tab, current home tab stays on home. */
-  const openShopTab = (cat?: string) => {
+  const openPrizes = () => {
     setMenuOpen(false)
-    openInNewTab(cat ? { view: 'shop', category: cat } : { view: 'shop' })
-  }
-
-  const openPrizesTab = () => {
-    setMenuOpen(false)
-    openInNewTab({ view: 'prizes' })
+    setPrizeOpen(true)
   }
 
   const openProduct = (p: Product) => {
@@ -450,24 +445,24 @@ export default function App() {
           <button
             type="button"
             className={view === 'shop' ? 'is-active' : ''}
-            onClick={() => openShopTab()}
+            onClick={() => goShop()}
           >
             {t('navShop')}
           </button>
           <button type="button" onClick={() => goShop('Lingerie')}>
             {t('navLingerie')}
           </button>
-          <button type="button" onClick={() => openShopTab('For Her')}>
+          <button type="button" onClick={() => goShop('For Her')}>
             {t('navForHer')}
           </button>
-          <button type="button" onClick={() => openShopTab('For Him')}>
+          <button type="button" onClick={() => goShop('For Him')}>
             {t('navForHim')}
           </button>
           <LanguageSwitcher />
           <button
             type="button"
             className="cart-pill prize-pill"
-            onClick={openPrizesTab}
+            onClick={openPrizes}
           >
             {t('navPrizes')} <em>{wonPrizes.filter((p) => !p.claimed).length}</em>
           </button>
@@ -489,7 +484,7 @@ export default function App() {
                 <BrandMark variant="hero" as="h1" className="rise" />
                 <p className="hero-line rise rise-delay-1">{t('heroLine')}</p>
                 <div className="hero-actions rise rise-delay-2">
-                  <button className="btn btn-primary" type="button" onClick={() => openShopTab()}>
+                  <button className="btn btn-primary" type="button" onClick={() => goShop()}>
                     {t('shopTheEdit')}
                   </button>
                   <button className="btn btn-ghost" type="button" onClick={() => goShop('Lingerie')}>

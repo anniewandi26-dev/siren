@@ -4,6 +4,7 @@ import { BrandMark } from './components/BrandMark'
 import { LanguageSwitcher } from './components/LanguageSwitcher'
 import { LotteryWheel } from './components/LotteryWheel'
 import { PrizeClaim, type WonPrize } from './components/PrizeClaim'
+import { ProductDetail } from './components/ProductDetail'
 import { ShopCatalog } from './components/ShopCatalog'
 import { BRAND } from './brand'
 import {
@@ -56,7 +57,7 @@ const MOOD_ROOMS = [
 const SHOP_BANNER = assetUrl('/images/looks/01.jpg')
 
 export default function App() {
-  const { t, formatPrice, productName, productDesc } = useI18n()
+  const { t } = useI18n()
   const [products, setProducts] = useState<Product[]>([])
   const [loading, setLoading] = useState(true)
   const [view, setView] = useState<View>('home')
@@ -615,34 +616,17 @@ export default function App() {
         )}
 
         {view === 'detail' && selected && (
-          <section className="container detail">
-            <div>
-              <button className="back-link" type="button" onClick={() => setView('shop')}>
-                {t('backToShop')}
-              </button>
-              <div className="detail-media">
-                {westernCastImage(selected) ? (
-                  <img src={westernCastImage(selected)!} alt={selected.name} />
-                ) : (
-                  <div style={{ height: '100%', background: 'var(--ink-3)' }} />
-                )}
-              </div>
-            </div>
-            <div>
-              <p className="detail-kicker">{t(categoryKey(selected.category))}</p>
-              <h1 className="detail-title">{productName(selected.name)}</h1>
-              <p className="detail-price">{formatPrice(selected.price)}</p>
-              <p className="detail-desc">{productDesc()}</p>
-              <div className="detail-actions">
-                <button className="btn btn-primary" type="button" onClick={addToCart}>
-                  {t('addToBag')}
-                </button>
-                <button className="btn btn-ghost" type="button" onClick={() => goShop(selected.category)}>
-                  {t(categoryKey(selected.category))}
-                </button>
-              </div>
-            </div>
-          </section>
+          <ProductDetail
+            product={selected}
+            catalog={products}
+            onBack={() => setView('shop')}
+            onAdd={addToCart}
+            onOpenRelated={(p) => {
+              setSelected(p)
+              window.scrollTo({ top: 0, behavior: 'smooth' })
+            }}
+            onBrowseCategory={(category) => goShop(category)}
+          />
         )}
       </main>
 

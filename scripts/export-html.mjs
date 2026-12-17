@@ -127,10 +127,11 @@ const products = dedupeProducts(raw.products || [])
 console.log(`   ${products.length} products (from ${(raw.products || []).length})`)
 
 console.log('3/4 Vite single-file build…')
-execSync('npx vite build --config vite.standalone.config.ts', {
+execSync('node ./node_modules/vite/bin/vite.js build --config vite.standalone.config.ts', {
   cwd: root,
   stdio: 'inherit',
   env: { ...process.env, NODE_ENV: 'production' },
+  shell: true,
 })
 
 const distHtml = join(root, 'dist-standalone', 'index.html')

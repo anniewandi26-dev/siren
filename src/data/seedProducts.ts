@@ -10,6 +10,7 @@ export type Product = {
   currency?: string
   category: string
   source?: string
+  newArrival?: boolean
 }
 
 function slugify(name: string, fallback: string) {
@@ -96,6 +97,7 @@ function normalize(raw: Record<string, unknown>, index: number): Product {
     currency: 'MYR',
     category,
     source: String(raw.source || 'mixsextoy'),
+    newArrival: Boolean(raw.newArrival),
   }
 }
 
@@ -134,6 +136,7 @@ export function filterUniqueProducts(list: Product[]): Product[] {
   }
 
   return [...byKey.values()].sort((a, b) => {
+    if (Boolean(a.newArrival) !== Boolean(b.newArrival)) return a.newArrival ? -1 : 1
     const cat = a.category.localeCompare(b.category)
     if (cat !== 0) return cat
     return (a.price ?? 9999) - (b.price ?? 9999)

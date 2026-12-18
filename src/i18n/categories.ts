@@ -10,6 +10,7 @@ const CAT_KEYS: Record<string, MessageKey> = {
   BDSM: 'catBDSM',
   Anal: 'catAnal',
   Essentials: 'catEssentials',
+  New: 'catNew',
 }
 
 export function categoryKey(name: string): MessageKey {

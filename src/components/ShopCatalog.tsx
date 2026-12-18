@@ -28,12 +28,17 @@ export function ShopCatalog({ products, query, category, onOpen }: Props) {
         ? [...SHOP_SECTIONS]
         : SHOP_SECTIONS.filter((c) => c === category)
 
-    return cats
+    const arrivals =
+      category === 'All' ? products.filter((p) => p.newArrival && match(p)) : []
+
+    const rest = cats
       .map((cat) => ({
         cat,
         items: products.filter((p) => p.category === cat && match(p)),
       }))
       .filter((s) => s.items.length > 0)
+
+    return arrivals.length ? [{ cat: 'New', items: arrivals }, ...rest] : rest
   }, [products, query, category])
 
   if (!sections.length) {
@@ -173,7 +178,9 @@ function ProductGrid({
       {products.map((p) => (
         <button key={p.id} type="button" className="product" onClick={() => onOpen(p)}>
           <div className="product-media">
-            <span className="product-badge">{t(categoryKey(p.category))}</span>
+            <span className="product-badge">
+              {p.newArrival ? t('catNew') : t(categoryKey(p.category))}
+            </span>
             {westernCastImage(p) ? (
               <img src={westernCastImage(p)!} alt="" loading="lazy" />
             ) : (

@@ -199,6 +199,8 @@ export default function App() {
   }, [introPlaying, introIndex, introSlides.length])
 
   const featured = useMemo(() => {
+    const arrivals = products.filter((p) => p.newArrival)
+    if (arrivals.length) return arrivals.slice(0, 8)
     const lingerie = products.filter((p) => p.category === 'Lingerie').slice(0, 4)
     const rest = products.filter((p) => p.category !== 'Lingerie').slice(0, 8 - lingerie.length)
     return [...lingerie, ...rest].slice(0, 8)
@@ -537,7 +539,7 @@ export default function App() {
             <section className="section featured-section container">
               <div className="section-head">
                 <div>
-                  <p className="section-kicker">{t('tonightKicker')}</p>
+                  <p className="section-kicker">{t('catNew')}</p>
                   <h2 className="section-title">{t('theEdit')}</h2>
                   <p className="section-sub">
                     {loading
@@ -677,7 +679,9 @@ function ProductGrid({
       {products.map((p) => (
         <button key={p.id} type="button" className="product" onClick={() => onOpen(p)}>
           <div className="product-media">
-            <span className="product-badge">{t(categoryKey(p.category))}</span>
+            <span className="product-badge">
+              {p.newArrival ? t('catNew') : t(categoryKey(p.category))}
+            </span>
             {westernCastImage(p) ? (
               <img src={westernCastImage(p)!} alt="" loading="lazy" />
             ) : (

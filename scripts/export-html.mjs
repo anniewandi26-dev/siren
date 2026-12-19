@@ -152,7 +152,12 @@ if (html.includes('<div id="root"></div>')) {
 // Friendlier title for the shareable file
 html = html.replace(
   /<title>[^<]*<\/title>/,
-  '<title>SIREN — Pleasure, styled (offline HTML)</title>',
+  '<title>SIREN — 已更新 HTML 2026-12-19</title>',
+)
+html = html.replace(
+  '<head>',
+  `<head>
+    <!-- 更新备注：2026-12-19 已更新。Safari引导页已恢复；商店2234件；新品45件。 -->`,
 )
 
 if (!existsSync(desktop)) mkdirSync(desktop, { recursive: true })

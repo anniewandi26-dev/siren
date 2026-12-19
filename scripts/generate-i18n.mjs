@@ -134,6 +134,9 @@ const en = {
     'Once this page is opened in Safari, the site runs normally and this message stays hidden.',
   safariGateBtn: 'Open with Safari',
   safariGateCopyHint: 'Link copied — paste it in Safari to continue.',
+  updateMarkKicker: 'Update note',
+  updateMarkBody:
+    'Updated 2026-12-19: Safari gate restored. Shop now shows 2234 pieces, including 45 new arrivals.',
 }
 
 /** Partial overrides; missing keys fall back to English in runtime + we fill major locales fully below */
@@ -258,6 +261,8 @@ const packs = {
     safariGateNote: '此页面在 Safari 浏览器中打开后，网站即可正常运行，并且将此信息保持隐藏状态。',
     safariGateBtn: '使用 Safari 浏览器打开',
     safariGateCopyHint: '链接已复制 — 请粘贴到 Safari 中打开。',
+    updateMarkKicker: '更新备注',
+    updateMarkBody: '2026-12-19 已更新：恢复 Safari 引导页；商店现为 2234 件，其中新品 45 件。',
   },
   'zh-TW': {
     ageEnterTitle: '敢進來嗎',
@@ -379,6 +384,8 @@ const packs = {
     safariGateNote: '此頁面在 Safari 瀏覽器中打開後，網站即可正常運行，並且將此資訊保持隱藏狀態。',
     safariGateBtn: '使用 Safari 瀏覽器打開',
     safariGateCopyHint: '連結已複製 — 請貼到 Safari 中打開。',
+    updateMarkKicker: '更新備註',
+    updateMarkBody: '2026-12-19 已更新：恢復 Safari 引導頁；商店現為 2234 件，其中新品 45 件。',
   },
   ja: {
     ageEnterTitle: '敢えて入るなら',
@@ -732,6 +739,9 @@ const packs = {
       'Selepas dibuka dalam Safari, laman web akan berfungsi seperti biasa dan mesej ini kekal tersembunyi.',
     safariGateBtn: 'Buka dengan Safari',
     safariGateCopyHint: 'Pautan disalin — tampal dalam Safari untuk teruskan.',
+    updateMarkKicker: 'Nota kemas kini',
+    updateMarkBody:
+      'Dikemas kini 2026-12-19: pintu Safari dipulihkan. Kedai kini 2234 item, termasuk 45 ketibaan baharu.',
   },
 }
 

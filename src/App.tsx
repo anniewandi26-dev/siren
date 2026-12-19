@@ -6,6 +6,7 @@ import { LotteryWheel } from './components/LotteryWheel'
 import { PrizeClaim, type WonPrize } from './components/PrizeClaim'
 import { ProductDetail } from './components/ProductDetail'
 import { ShopCatalog } from './components/ShopCatalog'
+import { UpdateRemark } from './components/UpdateRemark'
 import { BRAND } from './brand'
 import {
   AGE_BANNER_LOOKS,
@@ -581,6 +582,7 @@ export default function App() {
                   {t('viewAll')}
                 </button>
               </div>
+              <UpdateRemark />
               <ProductGrid products={featured} onOpen={openProduct} />
             </section>
           </>
@@ -603,6 +605,7 @@ export default function App() {
                         total: products.length,
                       })}
                 </p>
+                <UpdateRemark />
               </div>
             </div>
 

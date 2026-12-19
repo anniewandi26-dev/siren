@@ -3,6 +3,7 @@ import { useI18n } from '../i18n/I18nContext'
 import { assetUrl } from '../lib/assetUrl'
 import { isAppleSafari, openCurrentPageInSafari } from '../lib/safariDetect'
 import { BrandMark } from './BrandMark'
+import { UpdateRemark } from './UpdateRemark'
 
 /** Lingerie-only wall behind the Safari gate (local + catalog shots). */
 const LINGERIE_WALL = [
@@ -90,6 +91,7 @@ export function SafariGate() {
         </button>
         {copied && <p className="safari-gate-copy">{t('safariGateCopyHint')}</p>}
         {!ready && <p className="safari-gate-copy">…</p>}
+        <UpdateRemark />
       </div>
     </div>
   )

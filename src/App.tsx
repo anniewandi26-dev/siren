@@ -20,7 +20,7 @@ import { useI18n } from './i18n/I18nContext'
 import type { MessageKey } from './i18n/messages'
 import { clearAgeConsent, enforceAgeGateOnEveryVisit } from './lib/ageGate'
 import { assetUrl } from './lib/assetUrl'
-import { parseRoute, type RouteTarget } from './lib/siteRoutes'
+import { openInNewTab, parseRoute, type RouteTarget } from './lib/siteRoutes'
 import { LOTTERY_ENABLED, SITE_TIMING } from './lib/siteTiming'
 
 type View = 'home' | 'shop' | 'detail'
@@ -214,6 +214,12 @@ export default function App() {
     window.scrollTo({ top: 0, behavior: 'smooth' })
   }
 
+  /** Marked header CTAs: new tab with the same SPA, home tab stays. */
+  const openShopTab = (cat?: string) => {
+    setMenuOpen(false)
+    openInNewTab(cat ? { view: 'shop', category: cat } : { view: 'shop' })
+  }
+
   const openPrizes = () => {
     setMenuOpen(false)
     setPrizeOpen(true)
@@ -273,10 +279,19 @@ export default function App() {
                   homeVisibleAtRef.current = null
                   setAgeOk(true)
                   setIntroIndex(0)
-                  setHomeReady(false)
-                  setIntroPlaying(true)
                   setLotteryOpen(false)
                   setLotteryShown(false)
+                  const route = deepLinkRef.current
+                  if (route.view === 'shop' || route.view === 'prizes') {
+                    // New-tab shop links: show the requested catalog immediately after 18+
+                    setIntroPlaying(false)
+                    setHomeReady(true)
+                    deepLinkAppliedRef.current = true
+                    applyDeepLink(route)
+                    return
+                  }
+                  setHomeReady(false)
+                  setIntroPlaying(true)
                   setView('home')
                 }}
               >
@@ -447,17 +462,17 @@ export default function App() {
           <button
             type="button"
             className={view === 'shop' ? 'is-active' : ''}
-            onClick={() => goShop()}
+            onClick={() => openShopTab()}
           >
             {t('navShop')}
           </button>
-          <button type="button" onClick={() => goShop('Lingerie')}>
+          <button type="button" onClick={() => openShopTab('Lingerie')}>
             {t('navLingerie')}
           </button>
-          <button type="button" onClick={() => goShop('For Her')}>
+          <button type="button" onClick={() => openShopTab('For Her')}>
             {t('navForHer')}
           </button>
-          <button type="button" onClick={() => goShop('For Him')}>
+          <button type="button" onClick={() => openShopTab('For Him')}>
             {t('navForHim')}
           </button>
           <LanguageSwitcher />

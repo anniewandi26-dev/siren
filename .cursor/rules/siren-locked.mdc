@@ -55,7 +55,7 @@ alwaysApply: true
 ## 商店
 - 商品去重后按分类**分段滚动**（`ShopCatalog`）
 - 搜索 + 分类加大易点
-- 导航：**商店 / 她的 / 他的 / 奖品 / 购买编辑** → **当前页内切换**（不再新开标签、不再重新进站）
+- 导航标记键：**商店 / 内衣 / 她的 / 他的** → **新标签**打开同一站点对应分类；首页标签不动；不另做 HTML
 
 ## 公网 + HTML（每次改完必做）
 - **公网 = GitHub Pages**（稳定域名）
@@ -65,7 +65,7 @@ alwaysApply: true
 
 ## 代码锚点
 - `src/lib/siteTiming.ts`
-- `src/App.tsx`（age / intro / lottery timer / in-page nav CTAs）
+- `src/App.tsx`（age / intro / lottery timer / marked nav new-tab CTAs）
 - `src/components/SafariGate.tsx` · `LotteryWheel.tsx` · `ShopCatalog.tsx` · `BrandMark.tsx`
 - `src/i18n/I18nContext.tsx`
 - `.cursor/rules/lottery-timing.mdc` · `ip-i18n-currency.mdc` · `safari-gate.mdc` · `public-html-sync.mdc`

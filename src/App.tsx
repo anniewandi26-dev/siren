@@ -20,6 +20,7 @@ import { useI18n } from './i18n/I18nContext'
 import type { MessageKey } from './i18n/messages'
 import { clearAgeConsent, enforceAgeGateOnEveryVisit } from './lib/ageGate'
 import { assetUrl } from './lib/assetUrl'
+import { isInSiteShopHandoff } from './lib/navHandoff'
 import { openInNewTab, parseRoute, type RouteTarget } from './lib/siteRoutes'
 import { LOTTERY_ENABLED, SITE_TIMING } from './lib/siteTiming'
 
@@ -60,21 +61,25 @@ export default function App() {
   const { t } = useI18n()
   const [products, setProducts] = useState<Product[]>([])
   const [loading, setLoading] = useState(true)
-  const [view, setView] = useState<View>('home')
+  const bootHandoff = isInSiteShopHandoff()
+  const bootRoute = parseRoute()
+  const [view, setView] = useState<View>(bootHandoff && bootRoute.view === 'shop' ? 'shop' : 'home')
   const [selected, setSelected] = useState<Product | null>(null)
   const [query, setQuery] = useState('')
-  const [category, setCategory] = useState('All')
+  const [category, setCategory] = useState(
+    bootHandoff && bootRoute.view === 'shop' && bootRoute.category ? bootRoute.category : 'All',
+  )
   const [cartCount, setCartCount] = useState(0)
   const [menuOpen, setMenuOpen] = useState(false)
   const [scrolled, setScrolled] = useState(false)
-  // Permanent policy: every visitor / every reload starts at 18+ (never saved)
-  const [ageOk, setAgeOk] = useState(false)
+  // Cold visits still start at 18+. In-site shop tabs skip re-entry.
+  const [ageOk, setAgeOk] = useState(bootHandoff)
   const [introPlaying, setIntroPlaying] = useState(false)
   const [introIndex, setIntroIndex] = useState(0)
   const [lotteryOpen, setLotteryOpen] = useState(false)
   const [lotteryShown, setLotteryShown] = useState(false)
   /** true = 闪图结束，主页 Hero 已在屏幕上 */
-  const [homeReady, setHomeReady] = useState(false)
+  const [homeReady, setHomeReady] = useState(bootHandoff)
   const [wonPrizes, setWonPrizes] = useState<WonPrize[]>(() => loadSessionPrizes())
   const [prizeOpen, setPrizeOpen] = useState(false)
   const lotteryTimerRef = useRef<number | null>(null)
@@ -108,6 +113,16 @@ export default function App() {
   }
 
   useEffect(() => {
+    if (isInSiteShopHandoff()) {
+      const route = parseRoute()
+      deepLinkRef.current = route
+      deepLinkAppliedRef.current = true
+      setAgeOk(true)
+      setHomeReady(true)
+      setIntroPlaying(false)
+      applyDeepLink(route)
+      return
+    }
     return enforceAgeGateOnEveryVisit(() => {
       clearLotteryTimer()
       homeVisibleAtRef.current = null

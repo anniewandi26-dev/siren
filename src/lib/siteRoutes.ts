@@ -1,3 +1,5 @@
+import { markNavHandoff } from './navHandoff'
+
 /** Same SPA, deep-linked into a new browser tab — no extra HTML files. */
 
 export type RouteTarget =
@@ -37,6 +39,7 @@ export function buildRouteUrl(target: RouteTarget): string {
 
 /** Open shop / category / prizes in a new tab; current home tab stays put. */
 export function openInNewTab(target: RouteTarget) {
+  markNavHandoff()
   const href = buildRouteUrl(target)
   // <a target="_blank"> is more reliable on iOS Safari than window.open alone
   const a = document.createElement('a')

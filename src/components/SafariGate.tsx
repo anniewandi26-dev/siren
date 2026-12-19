@@ -31,12 +31,9 @@ const LINGERIE_WALL = [
  * Hidden only when the visitor is already in Apple Safari.
  * Language follows IP / manual locale via t().
  */
-/** TEMP: set true to restore Safari 强制门 */
-const SAFARI_GATE_ENABLED = false
-
 export function SafariGate() {
   const { t, ready } = useI18n()
-  const [blocked] = useState(() => SAFARI_GATE_ENABLED && !isAppleSafari())
+  const [blocked] = useState(() => !isAppleSafari())
   const [copied, setCopied] = useState(false)
 
   useEffect(() => {

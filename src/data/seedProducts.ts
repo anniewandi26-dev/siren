@@ -39,22 +39,15 @@ function guessCategory(name: string, url = '', image = '') {
   return 'Essentials'
 }
 
-/** Collapse color / pack variants so the same piece is not listed twice. */
+/** Same listing title stays once; distinct colors / sizes remain separate SKUs. */
 export function productDedupeKey(name: string, url = '', id = '') {
   const bare = String(name || '')
     .toLowerCase()
-    .replace(/\([^)]*\)/g, ' ')
-    .replace(/\[[^\]]*]/g, ' ')
-    .replace(
-      /\b(black|white|red|pink|purple|blue|green|nude|beige|wine|rose|gold|silver|grey|gray|brown|khaki|leopard|navy|ivory|hot pink|dark|light|color|colour)\b/gi,
-      ' ',
-    )
-    .replace(/\b\d+(\.\d+)?\s?(ml|cm|mm|pcs?|pack|set|pcs)\b/gi, ' ')
     .replace(/[^a-z0-9\u4e00-\u9fff]+/g, ' ')
     .replace(/\s+/g, ' ')
     .trim()
 
-  if (bare.length >= 12) return `name:${bare}`
+  if (bare.length >= 8) return `name:${bare}`
   if (url) return `url:${url.toLowerCase().split('?')[0]}`
   if (id) return `id:${id}`
   return `name:${bare || Math.random().toString(36)}`

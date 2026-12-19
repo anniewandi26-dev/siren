@@ -4,7 +4,7 @@ import { categoryKey } from '../i18n/categories'
 import { useI18n } from '../i18n/I18nContext'
 import { westernCastImage } from '../data/ageGateLooks'
 
-const CHUNK = 12
+const CHUNK = 24
 
 type Props = {
   products: Product[]
@@ -94,6 +94,7 @@ function CategorySection({
 }) {
   const { t } = useI18n()
   const ref = useRef<HTMLElement>(null)
+  const moreRef = useRef<HTMLDivElement>(null)
   const [visible, setVisible] = useState(priority)
   const [shown, setShown] = useState(CHUNK)
 
@@ -117,6 +118,22 @@ function CategorySection({
   useEffect(() => {
     setShown(CHUNK)
   }, [items])
+
+  useEffect(() => {
+    if (!visible || shown >= items.length) return
+    const el = moreRef.current
+    if (!el) return
+    const io = new IntersectionObserver(
+      ([entry]) => {
+        if (entry?.isIntersecting) {
+          setShown((n) => Math.min(items.length, n + CHUNK))
+        }
+      },
+      { rootMargin: '480px 0px' },
+    )
+    io.observe(el)
+    return () => io.disconnect()
+  }, [visible, shown, items.length])
 
   const slice = visible ? items.slice(0, shown) : []
   const more = items.length - shown
@@ -142,13 +159,13 @@ function CategorySection({
         <>
           <ProductGrid products={slice} onOpen={onOpen} />
           {more > 0 && (
-            <div className="shop-section-more">
+            <div className="shop-section-more" ref={moreRef}>
               <button
                 type="button"
                 className="btn btn-ghost"
-                onClick={() => setShown((n) => n + CHUNK)}
+                onClick={() => setShown(items.length)}
               >
-                {t('viewAll')} · +{Math.min(CHUNK, more)}
+                {t('viewAll')} · +{more}
               </button>
             </div>
           )}

@@ -125,7 +125,7 @@ export const MESSAGES: Record<LocaleCode, Record<MessageKey, string>> = {
     "safariGateBtn": "Open with Safari",
     "safariGateCopyHint": "Link copied — paste it in Safari to continue.",
     "updateMarkKicker": "Update note",
-    "updateMarkBody": "Updated 2026-12-19: Safari gate restored. Shop now shows 2234 pieces, including 45 new arrivals."
+    "updateMarkBody": "Updated 2026-12-24: new black-gold boutique design. Shop now shows 2264 pieces with prices, including 30 newly added items."
   },
   "zh-CN": {
     "ageEnterTitle": "敢进来吗",
@@ -248,7 +248,7 @@ export const MESSAGES: Record<LocaleCode, Record<MessageKey, string>> = {
     "safariGateBtn": "使用 Safari 浏览器打开",
     "safariGateCopyHint": "链接已复制 — 请粘贴到 Safari 中打开。",
     "updateMarkKicker": "更新备注",
-    "updateMarkBody": "2026-12-19 已更新：恢复 Safari 引导页；商店现为 2234 件，其中新品 45 件。"
+    "updateMarkBody": "2026-12-24 已更新：全新黑金网页版本；商店现为 2264 件并附上价钱，其中新补 30 件。"
   },
   "zh-TW": {
     "ageEnterTitle": "敢進來嗎",
@@ -371,7 +371,7 @@ export const MESSAGES: Record<LocaleCode, Record<MessageKey, string>> = {
     "safariGateBtn": "使用 Safari 瀏覽器打開",
     "safariGateCopyHint": "連結已複製 — 請貼到 Safari 中打開。",
     "updateMarkKicker": "更新備註",
-    "updateMarkBody": "2026-12-19 已更新：恢復 Safari 引導頁；商店現為 2234 件，其中新品 45 件。"
+    "updateMarkBody": "2026-12-24 已更新：全新黑金網頁版本；商店現為 2264 件並附上價錢，其中新補 30 件。"
   },
   "ja": {
     "ageEnterTitle": "敢えて入るなら",
@@ -724,7 +724,7 @@ export const MESSAGES: Record<LocaleCode, Record<MessageKey, string>> = {
     "safariGateBtn": "Buka dengan Safari",
     "safariGateCopyHint": "Pautan disalin — tampal dalam Safari untuk teruskan.",
     "updateMarkKicker": "Nota kemas kini",
-    "updateMarkBody": "Dikemas kini 2026-12-19: pintu Safari dipulihkan. Kedai kini 2234 item, termasuk 45 ketibaan baharu."
+    "updateMarkBody": "Dikemas kini 2026-12-24: reka bentuk butik hitam-emas baharu. Kedai kini 2264 item dengan harga, termasuk 30 item baharu."
   },
   "es": {
     "ageEnterTitle": "Enter if you dare",
@@ -847,7 +847,7 @@ export const MESSAGES: Record<LocaleCode, Record<MessageKey, string>> = {
     "safariGateBtn": "Open with Safari",
     "safariGateCopyHint": "Link copied — paste it in Safari to continue.",
     "updateMarkKicker": "Update note",
-    "updateMarkBody": "Updated 2026-12-19: Safari gate restored. Shop now shows 2234 pieces, including 45 new arrivals."
+    "updateMarkBody": "Updated 2026-12-24: new black-gold boutique design. Shop now shows 2264 pieces with prices, including 30 newly added items."
   },
   "fr": {
     "ageEnterTitle": "Enter if you dare",
@@ -970,7 +970,7 @@ export const MESSAGES: Record<LocaleCode, Record<MessageKey, string>> = {
     "safariGateBtn": "Open with Safari",
     "safariGateCopyHint": "Link copied — paste it in Safari to continue.",
     "updateMarkKicker": "Update note",
-    "updateMarkBody": "Updated 2026-12-19: Safari gate restored. Shop now shows 2234 pieces, including 45 new arrivals."
+    "updateMarkBody": "Updated 2026-12-24: new black-gold boutique design. Shop now shows 2264 pieces with prices, including 30 newly added items."
   },
   "de": {
     "ageEnterTitle": "Enter if you dare",
@@ -1093,7 +1093,7 @@ export const MESSAGES: Record<LocaleCode, Record<MessageKey, string>> = {
     "safariGateBtn": "Open with Safari",
     "safariGateCopyHint": "Link copied — paste it in Safari to continue.",
     "updateMarkKicker": "Update note",
-    "updateMarkBody": "Updated 2026-12-19: Safari gate restored. Shop now shows 2234 pieces, including 45 new arrivals."
+    "updateMarkBody": "Updated 2026-12-24: new black-gold boutique design. Shop now shows 2264 pieces with prices, including 30 newly added items."
   },
   "it": {
     "ageEnterTitle": "Enter if you dare",
@@ -1216,7 +1216,7 @@ export const MESSAGES: Record<LocaleCode, Record<MessageKey, string>> = {
     "safariGateBtn": "Open with Safari",
     "safariGateCopyHint": "Link copied — paste it in Safari to continue.",
     "updateMarkKicker": "Update note",
-    "updateMarkBody": "Updated 2026-12-19: Safari gate restored. Shop now shows 2234 pieces, including 45 new arrivals."
+    "updateMarkBody": "Updated 2026-12-24: new black-gold boutique design. Shop now shows 2264 pieces with prices, including 30 newly added items."
   },
   "pt": {
     "ageEnterTitle": "Enter if you dare",
@@ -1339,7 +1339,7 @@ export const MESSAGES: Record<LocaleCode, Record<MessageKey, string>> = {
     "safariGateBtn": "Open with Safari",
     "safariGateCopyHint": "Link copied — paste it in Safari to continue.",
     "updateMarkKicker": "Update note",
-    "updateMarkBody": "Updated 2026-12-19: Safari gate restored. Shop now shows 2234 pieces, including 45 new arrivals."
+    "updateMarkBody": "Updated 2026-12-24: new black-gold boutique design. Shop now shows 2264 pieces with prices, including 30 newly added items."
   },
   "pt-BR": {
     "ageEnterTitle": "Enter if you dare",
@@ -1462,7 +1462,7 @@ export const MESSAGES: Record<LocaleCode, Record<MessageKey, string>> = {
     "safariGateBtn": "Open with Safari",
     "safariGateCopyHint": "Link copied — paste it in Safari to continue.",
     "updateMarkKicker": "Update note",
-    "updateMarkBody": "Updated 2026-12-19: Safari gate restored. Shop now shows 2234 pieces, including 45 new arrivals."
+    "updateMarkBody": "Updated 2026-12-24: new black-gold boutique design. Shop now shows 2264 pieces with prices, including 30 newly added items."
   },
   "ru": {
     "ageEnterTitle": "Enter if you dare",
@@ -1585,7 +1585,7 @@ export const MESSAGES: Record<LocaleCode, Record<MessageKey, string>> = {
     "safariGateBtn": "Open with Safari",
     "safariGateCopyHint": "Link copied — paste it in Safari to continue.",
     "updateMarkKicker": "Update note",
-    "updateMarkBody": "Updated 2026-12-19: Safari gate restored. Shop now shows 2234 pieces, including 45 new arrivals."
+    "updateMarkBody": "Updated 2026-12-24: new black-gold boutique design. Shop now shows 2264 pieces with prices, including 30 newly added items."
   },
   "ar": {
     "ageEnterTitle": "Enter if you dare",
@@ -1708,7 +1708,7 @@ export const MESSAGES: Record<LocaleCode, Record<MessageKey, string>> = {
     "safariGateBtn": "Open with Safari",
     "safariGateCopyHint": "Link copied — paste it in Safari to continue.",
     "updateMarkKicker": "Update note",
-    "updateMarkBody": "Updated 2026-12-19: Safari gate restored. Shop now shows 2234 pieces, including 45 new arrivals."
+    "updateMarkBody": "Updated 2026-12-24: new black-gold boutique design. Shop now shows 2264 pieces with prices, including 30 newly added items."
   },
   "hi": {
     "ageEnterTitle": "Enter if you dare",
@@ -1831,7 +1831,7 @@ export const MESSAGES: Record<LocaleCode, Record<MessageKey, string>> = {
     "safariGateBtn": "Open with Safari",
     "safariGateCopyHint": "Link copied — paste it in Safari to continue.",
     "updateMarkKicker": "Update note",
-    "updateMarkBody": "Updated 2026-12-19: Safari gate restored. Shop now shows 2234 pieces, including 45 new arrivals."
+    "updateMarkBody": "Updated 2026-12-24: new black-gold boutique design. Shop now shows 2264 pieces with prices, including 30 newly added items."
   },
   "th": {
     "ageEnterTitle": "Enter if you dare",
@@ -1954,7 +1954,7 @@ export const MESSAGES: Record<LocaleCode, Record<MessageKey, string>> = {
     "safariGateBtn": "Open with Safari",
     "safariGateCopyHint": "Link copied — paste it in Safari to continue.",
     "updateMarkKicker": "Update note",
-    "updateMarkBody": "Updated 2026-12-19: Safari gate restored. Shop now shows 2234 pieces, including 45 new arrivals."
+    "updateMarkBody": "Updated 2026-12-24: new black-gold boutique design. Shop now shows 2264 pieces with prices, including 30 newly added items."
   },
   "vi": {
     "ageEnterTitle": "Enter if you dare",
@@ -2077,7 +2077,7 @@ export const MESSAGES: Record<LocaleCode, Record<MessageKey, string>> = {
     "safariGateBtn": "Open with Safari",
     "safariGateCopyHint": "Link copied — paste it in Safari to continue.",
     "updateMarkKicker": "Update note",
-    "updateMarkBody": "Updated 2026-12-19: Safari gate restored. Shop now shows 2234 pieces, including 45 new arrivals."
+    "updateMarkBody": "Updated 2026-12-24: new black-gold boutique design. Shop now shows 2264 pieces with prices, including 30 newly added items."
   },
   "id": {
     "ageEnterTitle": "Enter if you dare",
@@ -2200,7 +2200,7 @@ export const MESSAGES: Record<LocaleCode, Record<MessageKey, string>> = {
     "safariGateBtn": "Open with Safari",
     "safariGateCopyHint": "Link copied — paste it in Safari to continue.",
     "updateMarkKicker": "Update note",
-    "updateMarkBody": "Updated 2026-12-19: Safari gate restored. Shop now shows 2234 pieces, including 45 new arrivals."
+    "updateMarkBody": "Updated 2026-12-24: new black-gold boutique design. Shop now shows 2264 pieces with prices, including 30 newly added items."
   },
   "tr": {
     "ageEnterTitle": "Enter if you dare",
@@ -2323,7 +2323,7 @@ export const MESSAGES: Record<LocaleCode, Record<MessageKey, string>> = {
     "safariGateBtn": "Open with Safari",
     "safariGateCopyHint": "Link copied — paste it in Safari to continue.",
     "updateMarkKicker": "Update note",
-    "updateMarkBody": "Updated 2026-12-19: Safari gate restored. Shop now shows 2234 pieces, including 45 new arrivals."
+    "updateMarkBody": "Updated 2026-12-24: new black-gold boutique design. Shop now shows 2264 pieces with prices, including 30 newly added items."
   },
   "pl": {
     "ageEnterTitle": "Enter if you dare",
@@ -2446,7 +2446,7 @@ export const MESSAGES: Record<LocaleCode, Record<MessageKey, string>> = {
     "safariGateBtn": "Open with Safari",
     "safariGateCopyHint": "Link copied — paste it in Safari to continue.",
     "updateMarkKicker": "Update note",
-    "updateMarkBody": "Updated 2026-12-19: Safari gate restored. Shop now shows 2234 pieces, including 45 new arrivals."
+    "updateMarkBody": "Updated 2026-12-24: new black-gold boutique design. Shop now shows 2264 pieces with prices, including 30 newly added items."
   },
   "nl": {
     "ageEnterTitle": "Enter if you dare",
@@ -2569,7 +2569,7 @@ export const MESSAGES: Record<LocaleCode, Record<MessageKey, string>> = {
     "safariGateBtn": "Open with Safari",
     "safariGateCopyHint": "Link copied — paste it in Safari to continue.",
     "updateMarkKicker": "Update note",
-    "updateMarkBody": "Updated 2026-12-19: Safari gate restored. Shop now shows 2234 pieces, including 45 new arrivals."
+    "updateMarkBody": "Updated 2026-12-24: new black-gold boutique design. Shop now shows 2264 pieces with prices, including 30 newly added items."
   },
   "sv": {
     "ageEnterTitle": "Enter if you dare",
@@ -2692,7 +2692,7 @@ export const MESSAGES: Record<LocaleCode, Record<MessageKey, string>> = {
     "safariGateBtn": "Open with Safari",
     "safariGateCopyHint": "Link copied — paste it in Safari to continue.",
     "updateMarkKicker": "Update note",
-    "updateMarkBody": "Updated 2026-12-19: Safari gate restored. Shop now shows 2234 pieces, including 45 new arrivals."
+    "updateMarkBody": "Updated 2026-12-24: new black-gold boutique design. Shop now shows 2264 pieces with prices, including 30 newly added items."
   },
   "da": {
     "ageEnterTitle": "Enter if you dare",
@@ -2815,7 +2815,7 @@ export const MESSAGES: Record<LocaleCode, Record<MessageKey, string>> = {
     "safariGateBtn": "Open with Safari",
     "safariGateCopyHint": "Link copied — paste it in Safari to continue.",
     "updateMarkKicker": "Update note",
-    "updateMarkBody": "Updated 2026-12-19: Safari gate restored. Shop now shows 2234 pieces, including 45 new arrivals."
+    "updateMarkBody": "Updated 2026-12-24: new black-gold boutique design. Shop now shows 2264 pieces with prices, including 30 newly added items."
   },
   "fi": {
     "ageEnterTitle": "Enter if you dare",
@@ -2938,7 +2938,7 @@ export const MESSAGES: Record<LocaleCode, Record<MessageKey, string>> = {
     "safariGateBtn": "Open with Safari",
     "safariGateCopyHint": "Link copied — paste it in Safari to continue.",
     "updateMarkKicker": "Update note",
-    "updateMarkBody": "Updated 2026-12-19: Safari gate restored. Shop now shows 2234 pieces, including 45 new arrivals."
+    "updateMarkBody": "Updated 2026-12-24: new black-gold boutique design. Shop now shows 2264 pieces with prices, including 30 newly added items."
   },
   "no": {
     "ageEnterTitle": "Enter if you dare",
@@ -3061,7 +3061,7 @@ export const MESSAGES: Record<LocaleCode, Record<MessageKey, string>> = {
     "safariGateBtn": "Open with Safari",
     "safariGateCopyHint": "Link copied — paste it in Safari to continue.",
     "updateMarkKicker": "Update note",
-    "updateMarkBody": "Updated 2026-12-19: Safari gate restored. Shop now shows 2234 pieces, including 45 new arrivals."
+    "updateMarkBody": "Updated 2026-12-24: new black-gold boutique design. Shop now shows 2264 pieces with prices, including 30 newly added items."
   },
   "cs": {
     "ageEnterTitle": "Enter if you dare",
@@ -3184,7 +3184,7 @@ export const MESSAGES: Record<LocaleCode, Record<MessageKey, string>> = {
     "safariGateBtn": "Open with Safari",
     "safariGateCopyHint": "Link copied — paste it in Safari to continue.",
     "updateMarkKicker": "Update note",
-    "updateMarkBody": "Updated 2026-12-19: Safari gate restored. Shop now shows 2234 pieces, including 45 new arrivals."
+    "updateMarkBody": "Updated 2026-12-24: new black-gold boutique design. Shop now shows 2264 pieces with prices, including 30 newly added items."
   },
   "el": {
     "ageEnterTitle": "Enter if you dare",
@@ -3307,7 +3307,7 @@ export const MESSAGES: Record<LocaleCode, Record<MessageKey, string>> = {
     "safariGateBtn": "Open with Safari",
     "safariGateCopyHint": "Link copied — paste it in Safari to continue.",
     "updateMarkKicker": "Update note",
-    "updateMarkBody": "Updated 2026-12-19: Safari gate restored. Shop now shows 2234 pieces, including 45 new arrivals."
+    "updateMarkBody": "Updated 2026-12-24: new black-gold boutique design. Shop now shows 2264 pieces with prices, including 30 newly added items."
   },
   "he": {
     "ageEnterTitle": "Enter if you dare",
@@ -3430,7 +3430,7 @@ export const MESSAGES: Record<LocaleCode, Record<MessageKey, string>> = {
     "safariGateBtn": "Open with Safari",
     "safariGateCopyHint": "Link copied — paste it in Safari to continue.",
     "updateMarkKicker": "Update note",
-    "updateMarkBody": "Updated 2026-12-19: Safari gate restored. Shop now shows 2234 pieces, including 45 new arrivals."
+    "updateMarkBody": "Updated 2026-12-24: new black-gold boutique design. Shop now shows 2264 pieces with prices, including 30 newly added items."
   },
   "hu": {
     "ageEnterTitle": "Enter if you dare",
@@ -3553,7 +3553,7 @@ export const MESSAGES: Record<LocaleCode, Record<MessageKey, string>> = {
     "safariGateBtn": "Open with Safari",
     "safariGateCopyHint": "Link copied — paste it in Safari to continue.",
     "updateMarkKicker": "Update note",
-    "updateMarkBody": "Updated 2026-12-19: Safari gate restored. Shop now shows 2234 pieces, including 45 new arrivals."
+    "updateMarkBody": "Updated 2026-12-24: new black-gold boutique design. Shop now shows 2264 pieces with prices, including 30 newly added items."
   },
   "ro": {
     "ageEnterTitle": "Enter if you dare",
@@ -3676,7 +3676,7 @@ export const MESSAGES: Record<LocaleCode, Record<MessageKey, string>> = {
     "safariGateBtn": "Open with Safari",
     "safariGateCopyHint": "Link copied — paste it in Safari to continue.",
     "updateMarkKicker": "Update note",
-    "updateMarkBody": "Updated 2026-12-19: Safari gate restored. Shop now shows 2234 pieces, including 45 new arrivals."
+    "updateMarkBody": "Updated 2026-12-24: new black-gold boutique design. Shop now shows 2264 pieces with prices, including 30 newly added items."
   },
   "uk": {
     "ageEnterTitle": "Enter if you dare",
@@ -3799,7 +3799,7 @@ export const MESSAGES: Record<LocaleCode, Record<MessageKey, string>> = {
     "safariGateBtn": "Open with Safari",
     "safariGateCopyHint": "Link copied — paste it in Safari to continue.",
     "updateMarkKicker": "Update note",
-    "updateMarkBody": "Updated 2026-12-19: Safari gate restored. Shop now shows 2234 pieces, including 45 new arrivals."
+    "updateMarkBody": "Updated 2026-12-24: new black-gold boutique design. Shop now shows 2264 pieces with prices, including 30 newly added items."
   },
   "bn": {
     "ageEnterTitle": "Enter if you dare",
@@ -3922,7 +3922,7 @@ export const MESSAGES: Record<LocaleCode, Record<MessageKey, string>> = {
     "safariGateBtn": "Open with Safari",
     "safariGateCopyHint": "Link copied — paste it in Safari to continue.",
     "updateMarkKicker": "Update note",
-    "updateMarkBody": "Updated 2026-12-19: Safari gate restored. Shop now shows 2234 pieces, including 45 new arrivals."
+    "updateMarkBody": "Updated 2026-12-24: new black-gold boutique design. Shop now shows 2264 pieces with prices, including 30 newly added items."
   },
   "tl": {
     "ageEnterTitle": "Enter if you dare",
@@ -4045,7 +4045,7 @@ export const MESSAGES: Record<LocaleCode, Record<MessageKey, string>> = {
     "safariGateBtn": "Open with Safari",
     "safariGateCopyHint": "Link copied — paste it in Safari to continue.",
     "updateMarkKicker": "Update note",
-    "updateMarkBody": "Updated 2026-12-19: Safari gate restored. Shop now shows 2234 pieces, including 45 new arrivals."
+    "updateMarkBody": "Updated 2026-12-24: new black-gold boutique design. Shop now shows 2264 pieces with prices, including 30 newly added items."
   },
   "fa": {
     "ageEnterTitle": "Enter if you dare",
@@ -4168,7 +4168,7 @@ export const MESSAGES: Record<LocaleCode, Record<MessageKey, string>> = {
     "safariGateBtn": "Open with Safari",
     "safariGateCopyHint": "Link copied — paste it in Safari to continue.",
     "updateMarkKicker": "Update note",
-    "updateMarkBody": "Updated 2026-12-19: Safari gate restored. Shop now shows 2234 pieces, including 45 new arrivals."
+    "updateMarkBody": "Updated 2026-12-24: new black-gold boutique design. Shop now shows 2264 pieces with prices, including 30 newly added items."
   },
   "ur": {
     "ageEnterTitle": "Enter if you dare",
@@ -4291,7 +4291,7 @@ export const MESSAGES: Record<LocaleCode, Record<MessageKey, string>> = {
     "safariGateBtn": "Open with Safari",
     "safariGateCopyHint": "Link copied — paste it in Safari to continue.",
     "updateMarkKicker": "Update note",
-    "updateMarkBody": "Updated 2026-12-19: Safari gate restored. Shop now shows 2234 pieces, including 45 new arrivals."
+    "updateMarkBody": "Updated 2026-12-24: new black-gold boutique design. Shop now shows 2264 pieces with prices, including 30 newly added items."
   },
   "sw": {
     "ageEnterTitle": "Enter if you dare",
@@ -4414,7 +4414,7 @@ export const MESSAGES: Record<LocaleCode, Record<MessageKey, string>> = {
     "safariGateBtn": "Open with Safari",
     "safariGateCopyHint": "Link copied — paste it in Safari to continue.",
     "updateMarkKicker": "Update note",
-    "updateMarkBody": "Updated 2026-12-19: Safari gate restored. Shop now shows 2234 pieces, including 45 new arrivals."
+    "updateMarkBody": "Updated 2026-12-24: new black-gold boutique design. Shop now shows 2264 pieces with prices, including 30 newly added items."
   }
 } as Record<LocaleCode, Record<MessageKey, string>>
 

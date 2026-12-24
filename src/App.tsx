@@ -509,21 +509,24 @@ export default function App() {
         {view === 'home' && (
           <>
             <section className="hero">
-              <div className="hero-media" aria-hidden>
-                <img src={HERO_IMAGE} alt="" fetchPriority="high" />
-              </div>
               <div className="hero-veil" aria-hidden />
-              <div className="container hero-copy">
-                <BrandMark variant="hero" as="h1" className="rise" />
-                <p className="hero-line rise rise-delay-1">{t('heroLine')}</p>
-                <div className="hero-actions rise rise-delay-2">
-                  <button className="btn btn-primary" type="button" onClick={() => goShop()}>
-                    {t('shopTheEdit')}
-                  </button>
-                  <button className="btn btn-ghost" type="button" onClick={() => goShop('Lingerie')}>
-                    {t('lingerie')}
-                  </button>
+              <div className="container hero-split">
+                <div className="hero-copy">
+                  <p className="section-kicker rise">{t('ageKicker')}</p>
+                  <BrandMark variant="hero" as="h1" className="rise" />
+                  <p className="hero-line rise rise-delay-1">{t('heroLine')}</p>
+                  <div className="hero-actions rise rise-delay-2">
+                    <button className="btn btn-primary" type="button" onClick={() => goShop()}>
+                      {t('shopTheEdit')}
+                    </button>
+                    <button className="btn btn-ghost" type="button" onClick={() => goShop('Lingerie')}>
+                      {t('lingerie')}
+                    </button>
+                  </div>
                 </div>
+                <figure className="hero-frame rise rise-delay-1">
+                  <img src={HERO_IMAGE} alt="" fetchPriority="high" />
+                </figure>
               </div>
             </section>
 

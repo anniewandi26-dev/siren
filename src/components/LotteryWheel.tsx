@@ -19,10 +19,10 @@ type Props = {
 const SPIN_MS = SITE_TIMING.LOTTERY_SPIN_MS
 const CHANCES = 3
 const FIREWORKS_MS = SITE_TIMING.LOTTERY_FIREWORKS_MS
-/** Win wedges — rose / wine / blush alternating */
-const SEG_WIN = ['#7a3142', '#3a1c24', '#a04d5c', '#2a151a', '#8b3d4e', '#452028']
-const SEG_MISS = '#121010'
-const BURST_COLORS = ['#e8a0a8', '#f3d0d4', '#d9c2a3', '#fff7f2', '#c45c6a', '#ffd6a5']
+/** Win wedges — obsidian / antique gold alternating */
+const SEG_WIN = ['#8a7040', '#1a1e28', '#c6a46a', '#10131a', '#a8884e', '#161b24']
+const SEG_MISS = '#0b0d12'
+const BURST_COLORS = ['#c6a46a', '#e6d3a8', '#f4efe6', '#fff7f2', '#8a7040', '#ffd6a5']
 
 function shortName(name: string) {
   const cleaned = name

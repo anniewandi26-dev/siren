@@ -152,12 +152,17 @@ if (html.includes('<div id="root"></div>')) {
 // Friendlier title for the shareable file
 html = html.replace(
   /<title>[^<]*<\/title>/,
-  '<title>SIREN — 已更新 HTML 2026-12-24</title>',
+  '<title>SIREN — 新版本 HTML 2026-12-24</title>',
 )
 html = html.replace(
   '<head>',
   `<head>
-    <!-- 更新备注：2026-12-24 已更新。开场 5 张图改成店内商品，并附上价钱。 -->`,
+    <!-- 新版本标记：2026-12-24。全部语言按 IP 显示，包括开场商品广告页。 -->`,
+)
+html = html.replace(
+  '<body>',
+  `<body>
+    <div id="siren-html-version" style="position:sticky;top:0;z-index:9999;padding:10px 14px;background:#c6a46a;color:#14110c;font:600 14px/1.4 sans-serif;text-align:center;">新版本 · 2026-12-24 · 语言跟随 IP · 开场广告页同步</div>`,
 )
 
 if (!existsSync(desktop)) mkdirSync(desktop, { recursive: true })

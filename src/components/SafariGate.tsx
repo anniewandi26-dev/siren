@@ -75,23 +75,28 @@ export function SafariGate() {
 
       <div className="safari-gate-card">
         <BrandMark variant="panel" as="div" />
-        <p className="safari-gate-kicker">{t('safariGateKicker')}</p>
-        <h2 id="safari-gate-title">{t('safariGateTitle')}</h2>
-        <p className="safari-gate-body">{t('safariGateBody')}</p>
-        <p className="safari-gate-note">{t('safariGateNote')}</p>
-        <button
-          type="button"
-          className="btn btn-primary safari-gate-btn"
-          onClick={() => {
-            const r = openCurrentPageInSafari()
-            setCopied(Boolean(r.copied || r.attempted))
-          }}
-        >
-          {t('safariGateBtn')}
-        </button>
-        {copied && <p className="safari-gate-copy">{t('safariGateCopyHint')}</p>}
-        {!ready && <p className="safari-gate-copy">…</p>}
-        <UpdateRemark />
+        {ready ? (
+          <>
+            <p className="safari-gate-kicker">{t('safariGateKicker')}</p>
+            <h2 id="safari-gate-title">{t('safariGateTitle')}</h2>
+            <p className="safari-gate-body">{t('safariGateBody')}</p>
+            <p className="safari-gate-note">{t('safariGateNote')}</p>
+            <button
+              type="button"
+              className="btn btn-primary safari-gate-btn"
+              onClick={() => {
+                const r = openCurrentPageInSafari()
+                setCopied(Boolean(r.copied || r.attempted))
+              }}
+            >
+              {t('safariGateBtn')}
+            </button>
+            {copied && <p className="safari-gate-copy">{t('safariGateCopyHint')}</p>}
+            <UpdateRemark />
+          </>
+        ) : (
+          <p className="safari-gate-copy">…</p>
+        )}
       </div>
     </div>
   )

@@ -98,39 +98,49 @@ function fromBrowser(): GeoProfile {
   }
 }
 
-/** Resolve language + currency from visitor IP (multiple free endpoints). */
+function profileFromPayload(data: Record<string, unknown> | null): GeoProfile | null {
+  if (!data) return null
+  const country =
+    (typeof data.country_code === 'string' && data.country_code) ||
+    (typeof data.country === 'string' && data.country.length === 2 ? data.country : '')
+  if (!country) return null
+  if (data.success === false) return null
+  return fromCountry(
+    country,
+    typeof data.city === 'string' ? data.city : undefined,
+    typeof data.ip === 'string' ? data.ip : undefined,
+  )
+}
+
+/** Resolve language + currency from visitor IP. Endpoints race so the first valid country wins. */
 export async function detectGeoFromIp(): Promise<GeoProfile> {
-  // 1) ipapi.co
-  const a = await fetchJson('https://ipapi.co/json/')
-  if (a && typeof a.country_code === 'string') {
-    return fromCountry(
-      a.country_code,
-      typeof a.city === 'string' ? a.city : undefined,
-      typeof a.ip === 'string' ? a.ip : undefined,
-    )
-  }
+  const endpoints = [
+    'https://ipapi.co/json/',
+    'https://ipwho.is/',
+    'https://get.geojs.io/v1/ip/geo.json',
+    'https://ipinfo.io/json',
+  ]
 
-  // 2) ipwho.is
-  const b = await fetchJson('https://ipwho.is/')
-  if (b && b.success !== false && typeof b.country_code === 'string') {
-    return fromCountry(
-      b.country_code,
-      typeof b.city === 'string' ? b.city : undefined,
-      typeof b.ip === 'string' ? b.ip : undefined,
-    )
-  }
+  const winner = await new Promise<GeoProfile | null>((resolve) => {
+    let left = endpoints.length
+    let settled = false
+    for (const url of endpoints) {
+      void fetchJson(url).then((data) => {
+        if (settled) return
+        const profile = profileFromPayload(data)
+        if (profile) {
+          settled = true
+          resolve(profile)
+          return
+        }
+        left -= 1
+        if (left <= 0) resolve(null)
+      })
+    }
+  })
 
-  // 3) geojs
-  const c = await fetchJson('https://get.geojs.io/v1/ip/geo.json')
-  if (c && typeof c.country_code === 'string') {
-    return fromCountry(
-      c.country_code,
-      typeof c.city === 'string' ? c.city : undefined,
-      typeof c.ip === 'string' ? c.ip : undefined,
-    )
-  }
+  if (winner) return winner
 
-  // 4) browser language (currency from locale default) if all IP APIs fail
   try {
     return fromBrowser()
   } catch {

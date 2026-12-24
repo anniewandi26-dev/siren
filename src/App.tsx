@@ -59,7 +59,7 @@ const MOOD_ROOMS = [
 const SHOP_BANNER = assetUrl('/images/looks/01.jpg')
 
 export default function App() {
-  const { t, productName, formatPrice } = useI18n()
+  const { t, productName, formatPrice, ready } = useI18n()
   const [products, setProducts] = useState<Product[]>([])
   const [loading, setLoading] = useState(true)
   const bootHandoff = isInSiteShopHandoff()
@@ -250,6 +250,16 @@ export default function App() {
 
   const addToCart = () => setCartCount((c) => c + 1)
 
+  if (!ready) {
+    return (
+      <div className="age-gate" aria-busy="true">
+        <div className="age-gate-shell">
+          <BrandMark variant="panel" as="div" />
+        </div>
+      </div>
+    )
+  }
+
   if (!ageOk) {
     return (
       <div className="age-gate">
@@ -277,8 +287,8 @@ export default function App() {
         <div className="age-gate-shell">
           <section className="age-stage">
             <figure className="age-float age-float--her age-anim" style={{ animationDelay: '0.1s' }}>
-              <img src={AGE_SIDE_LOOKS[0].image} alt={AGE_SIDE_LOOKS[0].name} />
-              <figcaption>{AGE_SIDE_LOOKS[0].name}</figcaption>
+              <img src={AGE_SIDE_LOOKS[0].image} alt={productName(AGE_SIDE_LOOKS[0].name)} />
+              <figcaption>{productName(AGE_SIDE_LOOKS[0].name)}</figcaption>
             </figure>
 
             <div className="age-invite age-anim" style={{ animationDelay: '0.18s' }}>
@@ -316,8 +326,8 @@ export default function App() {
             </div>
 
             <figure className="age-float age-float--him age-anim" style={{ animationDelay: '0.26s' }}>
-              <img src={AGE_SIDE_LOOKS[1].image} alt={AGE_SIDE_LOOKS[1].name} />
-              <figcaption>{AGE_SIDE_LOOKS[1].name}</figcaption>
+              <img src={AGE_SIDE_LOOKS[1].image} alt={productName(AGE_SIDE_LOOKS[1].name)} />
+              <figcaption>{productName(AGE_SIDE_LOOKS[1].name)}</figcaption>
             </figure>
           </section>
 
@@ -328,8 +338,8 @@ export default function App() {
                 className={`age-runway-shot age-runway-shot--${(i % 4) + 1} age-anim`}
                 style={{ animationDelay: `${0.32 + i * 0.06}s` }}
               >
-                <img src={look.image} alt={look.name} />
-                <figcaption>{look.name}</figcaption>
+                <img src={look.image} alt={productName(look.name)} />
+                <figcaption>{productName(look.name)}</figcaption>
               </figure>
             ))}
           </section>
@@ -341,8 +351,8 @@ export default function App() {
                 className="age-film-frame age-anim"
                 style={{ animationDelay: `${0.85 + i * 0.07}s` }}
               >
-                <img src={look.image} alt={look.name} />
-                <figcaption>{look.name}</figcaption>
+                <img src={look.image} alt={productName(look.name)} />
+                <figcaption>{productName(look.name)}</figcaption>
               </figure>
             ))}
           </section>

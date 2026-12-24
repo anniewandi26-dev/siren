@@ -136,7 +136,7 @@ const en = {
   safariGateCopyHint: 'Link copied — paste it in Safari to continue.',
   updateMarkKicker: 'Update note',
   updateMarkBody:
-    'Updated 2026-12-24: the 5 opening slides now show boutique products with prices.',
+    'New version 2026-12-24: language follows your IP, including the opening product slides.',
 }
 
 /** Partial overrides; missing keys fall back to English in runtime + we fill major locales fully below */
@@ -262,7 +262,7 @@ const packs = {
     safariGateBtn: '使用 Safari 浏览器打开',
     safariGateCopyHint: '链接已复制 — 请粘贴到 Safari 中打开。',
     updateMarkKicker: '更新备注',
-    updateMarkBody: '2026-12-24 已更新：开场 5 张图改成店内商品，并附上价钱。',
+    updateMarkBody: '新版本 2026-12-24：全部语言按 IP 显示，包括开场商品广告页。',
   },
   'zh-TW': {
     ageEnterTitle: '敢進來嗎',
@@ -385,7 +385,7 @@ const packs = {
     safariGateBtn: '使用 Safari 瀏覽器打開',
     safariGateCopyHint: '連結已複製 — 請貼到 Safari 中打開。',
     updateMarkKicker: '更新備註',
-    updateMarkBody: '2026-12-24 已更新：開場 5 張圖改成店內商品，並附上價錢。',
+    updateMarkBody: '新版本 2026-12-24：全部語言按 IP 顯示，包括開場商品廣告頁。',
   },
   ja: {
     ageEnterTitle: '敢えて入るなら',
@@ -741,7 +741,7 @@ const packs = {
     safariGateCopyHint: 'Pautan disalin — tampal dalam Safari untuk teruskan.',
     updateMarkKicker: 'Nota kemas kini',
     updateMarkBody:
-      'Dikemas kini 2026-12-24: 5 slaid pembukaan kini tunjuk produk butik dengan harga.',
+      'Versi baharu 2026-12-24: semua bahasa ikut IP, termasuk slaid iklan produk pembukaan.',
   },
 }
 

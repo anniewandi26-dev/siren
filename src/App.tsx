@@ -59,7 +59,7 @@ const MOOD_ROOMS = [
 const SHOP_BANNER = assetUrl('/images/looks/01.jpg')
 
 export default function App() {
-  const { t } = useI18n()
+  const { t, productName, formatPrice } = useI18n()
   const [products, setProducts] = useState<Product[]>([])
   const [loading, setLoading] = useState(true)
   const bootHandoff = isInSiteShopHandoff()
@@ -195,7 +195,7 @@ export default function App() {
     return () => window.removeEventListener('scroll', onScroll)
   }, [])
 
-  // 18+ 后：一大张制服稳稳显示，再换下一张（不闪），5 张后进主页再开始 7 秒抽奖
+  // 18+ 后：一大张商品稳稳显示，再换下一张（不闪），5 张后进主页再开始 7 秒抽奖
   useEffect(() => {
     if (!introPlaying) return
     if (introIndex >= introSlides.length) {
@@ -374,7 +374,7 @@ export default function App() {
           <img
             key={slide.image}
             src={slide.image}
-            alt={slide.name}
+            alt={productName(slide.name)}
             className="intro-flash-img"
           />
           <span className="intro-flash-veil" aria-hidden />
@@ -382,8 +382,9 @@ export default function App() {
         </div>
         <div className="intro-flash-meta" key={`meta-${slide.image}`}>
           <BrandMark variant="intro" as="span" />
-          <p className="intro-flash-tag">{slide.tag}</p>
-          <p className="intro-flash-title">{slide.name}</p>
+          <p className="intro-flash-tag">{t(categoryKey(slide.category))}</p>
+          <p className="intro-flash-title">{productName(slide.name)}</p>
+          <p className="intro-flash-price">{formatPrice(slide.price)}</p>
           <div className="intro-flash-progress">
             <span>
               {introIndex + 1} / {introSlides.length}

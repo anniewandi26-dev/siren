@@ -34,32 +34,42 @@ export const AGE_BANNER_LOOKS = [
   { name: 'Leopard Sheer Dress', image: '/images/western/w4.jpg' },
 ].map((x) => ({ ...x, image: assetUrl(x.image) }))
 
-/** 5 uniforms after 18+ — appear one by one and stay on screen together */
+/** 5 catalog products after 18+ — real SKU photos, one full-screen slide at a time */
 export const INTRO_FLASH_LOOKS = [
   {
-    name: 'Sexy Bunny Open Bust',
-    tag: 'Uniform · Bunny',
-    image: '/images/looks/01.jpg',
+    name: 'FEE ET MOI - Sexy Bunny Nurse Bodysuit (Black)',
+    category: 'Lingerie',
+    price: 83,
+    image:
+      'https://www.mixsextoy.com/image/cache/catalog/Sextoy-Product/Sexy-Lingerie/6976309827027/out1-500x500.jpg',
   },
   {
-    name: 'Academy Girl Lace Slip',
-    tag: 'Uniform · Academy',
-    image: '/images/looks/02.jpg',
+    name: 'MizzZee - HuanQu Warming Tongue Licking Thrusting Swing Vibrator Massager (Chargeable - Pink)',
+    category: 'For Her',
+    price: 95,
+    image:
+      'https://www.mixsextoy.com/image/cache/catalog/Sextoy-Product/For-Women/G-Spot-Vibrators/6976309821650/out1-500x500.jpg',
   },
   {
-    name: 'Secretary Sheer Dress',
-    tag: 'Uniform · Office',
-    image: '/images/looks/03.jpg',
+    name: 'BAILE - Sexy Lady Skirt Realistic Vagina Vibrating Masturbator',
+    category: 'For Him',
+    price: 135,
+    image:
+      'https://www.mixsextoy.com/image/cache/catalog/Sextoy-Product/For-Men/Realistic-Vagina/6959532317145/MIX1-500x500.jpg',
   },
   {
-    name: 'Schoolgirl Uniform Sheer',
-    tag: 'Uniform · School',
-    image: '/images/looks/05.jpg',
+    name: 'MizzZee - LaLa Double Ended Wearing Pants (L:15cm - D:2cm)',
+    category: 'Couples',
+    price: 87,
+    image:
+      'https://www.mixsextoy.com/image/cache/catalog/Sextoy-Product/For-Couple/Strap-Ons/6937486633801/out1-500x500.jpg',
   },
   {
-    name: 'Sweet Milk Tea Uniform',
-    tag: 'Uniform · Maid',
-    image: '/images/looks/06.jpg',
+    name: 'MizzZee - Weapon Butt Plug Dual-Use Anal Vaginal (Transparent)',
+    category: 'Anal',
+    price: 69,
+    image:
+      'https://www.mixsextoy.com/image/cache/catalog/Sextoy-Product/For-Women/Glass-Dildos/6937486633641/out1-500x500.jpg',
   },
 ].map((x) => ({ ...x, image: assetUrl(x.image) }))
 

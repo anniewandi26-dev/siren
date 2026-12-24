@@ -136,7 +136,7 @@ const en = {
   safariGateCopyHint: 'Link copied — paste it in Safari to continue.',
   updateMarkKicker: 'Update note',
   updateMarkBody:
-    'Updated 2026-12-24: phone shop now uses larger 2-column product cards with clearer names and prices.',
+    'Updated 2026-12-24: the 5 opening slides now show boutique products with prices.',
 }
 
 /** Partial overrides; missing keys fall back to English in runtime + we fill major locales fully below */
@@ -262,7 +262,7 @@ const packs = {
     safariGateBtn: '使用 Safari 浏览器打开',
     safariGateCopyHint: '链接已复制 — 请粘贴到 Safari 中打开。',
     updateMarkKicker: '更新备注',
-    updateMarkBody: '2026-12-24 已更新：手机商店改成更大的两列商品卡，名称和价钱更清楚。',
+    updateMarkBody: '2026-12-24 已更新：开场 5 张图改成店内商品，并附上价钱。',
   },
   'zh-TW': {
     ageEnterTitle: '敢進來嗎',
@@ -385,7 +385,7 @@ const packs = {
     safariGateBtn: '使用 Safari 瀏覽器打開',
     safariGateCopyHint: '連結已複製 — 請貼到 Safari 中打開。',
     updateMarkKicker: '更新備註',
-    updateMarkBody: '2026-12-24 已更新：手機商店改成更大的兩列商品卡，名稱和價錢更清楚。',
+    updateMarkBody: '2026-12-24 已更新：開場 5 張圖改成店內商品，並附上價錢。',
   },
   ja: {
     ageEnterTitle: '敢えて入るなら',
@@ -741,7 +741,7 @@ const packs = {
     safariGateCopyHint: 'Pautan disalin — tampal dalam Safari untuk teruskan.',
     updateMarkKicker: 'Nota kemas kini',
     updateMarkBody:
-      'Dikemas kini 2026-12-24: kedai telefon kini guna kad produk 2 lajur yang lebih besar, nama dan harga lebih jelas.',
+      'Dikemas kini 2026-12-24: 5 slaid pembukaan kini tunjuk produk butik dengan harga.',
   },
 }
 

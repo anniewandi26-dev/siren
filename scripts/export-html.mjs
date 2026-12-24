@@ -157,7 +157,7 @@ html = html.replace(
 html = html.replace(
   '<head>',
   `<head>
-    <!-- 更新备注：2026-12-24 已更新。手机商店改成更大的两列商品卡，名称和价钱更清楚。 -->`,
+    <!-- 更新备注：2026-12-24 已更新。开场 5 张图改成店内商品，并附上价钱。 -->`,
 )
 
 if (!existsSync(desktop)) mkdirSync(desktop, { recursive: true })

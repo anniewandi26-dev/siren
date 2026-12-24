@@ -9,7 +9,17 @@
     />
     <meta name="format-detection" content="telephone=no" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
-    <title>SIREN — 已更新 2026-12-24</title>
+    <script>
+      (function () {
+        try {
+          var shortSide = Math.min(screen.width || 0, screen.height || 0);
+          if (shortSide > 0 && shortSide <= 540) {
+            document.documentElement.classList.add('is-phone');
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <title>SIREN — 已更新手机商品展示 2026-12-24</title>
     <meta
       name="description"
       content="SIREN — a fashion-forward adult boutique. Intimate essentials designed to feel as good as they look."
@@ -20,8 +30,8 @@
       href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;0,6..96,600;0,6..96,700;1,6..96,400;1,6..96,500;1,6..96,600&family=Syne:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
-    <script type="module" crossorigin src="/siren/assets/index-LA8Mc6gA.js"></script>
-    <link rel="stylesheet" crossorigin href="/siren/assets/index-Bs7jnbCu.css">
+    <script type="module" crossorigin src="/siren/assets/index-DmuY2a8P.js"></script>
+    <link rel="stylesheet" crossorigin href="/siren/assets/index-sVjd-vFr.css">
   </head>
   <body>
     <div id="root"></div>

@@ -747,7 +747,8 @@
 
 @media (max-width: 780px) {
   .product-grid {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.75rem 0.65rem;
   }
 }
 
@@ -3029,4 +3030,196 @@
 .shop-hero-copy .update-remark,
 .featured-section .update-remark {
   max-width: 42rem;
+}
+
+/* Phone catalog: 2-up cards, readable names, large tap targets.
+   html.is-phone covers in-app browsers that report a desktop layout width. */
+@media (max-width: 780px) {
+  .shop-jump {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    gap: 0.5rem;
+    padding-bottom: 0.85rem;
+  }
+
+  .shop-jump::-webkit-scrollbar {
+    display: none;
+  }
+
+  .shop-jump button {
+    flex: 0 0 auto;
+    min-height: 2.7rem;
+    padding: 0.7rem 0.9rem;
+    font-size: 0.78rem;
+  }
+
+  .product {
+    gap: 0.5rem;
+    padding: 0.45rem 0.45rem 0.65rem;
+    border: 1px solid rgba(198, 164, 106, 0.28);
+    background: rgba(16, 19, 26, 0.88);
+  }
+
+  .product-media {
+    aspect-ratio: 1 / 1;
+    border: 0;
+    background: #f3eee6;
+  }
+
+  .product-media img {
+    object-fit: contain;
+    padding: 0.4rem;
+    filter: none;
+  }
+
+  .product-media::after {
+    display: none;
+  }
+
+  .product-badge {
+    top: 0.4rem;
+    left: 0.4rem;
+    padding: 0.28rem 0.42rem;
+    font-size: 0.58rem;
+  }
+
+  .product-body {
+    gap: 0.22rem;
+    padding: 0 0.1rem;
+  }
+
+  .product-name {
+    font-size: 0.92rem;
+    line-height: 1.25;
+    -webkit-line-clamp: 3;
+  }
+
+  .product-price {
+    font-size: 0.95rem;
+  }
+
+  .update-remark {
+    margin-top: 0.7rem;
+    padding: 0.65rem 0.7rem;
+  }
+
+  .update-remark p {
+    font-size: 0.8rem;
+  }
+}
+
+html.is-phone .menu-toggle {
+  display: inline-flex;
+}
+
+html.is-phone .nav {
+  position: absolute;
+  top: calc(100% + 0.5rem);
+  right: 0;
+  left: 0;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1.15rem;
+  padding: 1.5rem;
+  background: rgba(7, 8, 12, 0.96);
+  border: 1px solid var(--line);
+  display: none;
+}
+
+html.is-phone .nav.is-open {
+  display: flex;
+}
+
+html.is-phone .site-header {
+  gap: 0.75rem;
+  padding-left: 0;
+  padding-right: 0;
+}
+
+html.is-phone .brand-mark--nav .brand-mark-word {
+  font-size: 1.7rem;
+}
+
+html.is-phone .container {
+  width: min(1180px, calc(100% - 1.25rem));
+}
+
+html.is-phone .shop-hero {
+  min-height: 12.5rem;
+}
+
+html.is-phone .shop-hero-title,
+html.is-phone .brand-mark--banner .brand-mark-word {
+  font-size: 2.4rem;
+}
+
+html.is-phone .product-grid,
+html.is-phone .detail-related-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem 0.65rem;
+}
+
+html.is-phone .detail {
+  grid-template-columns: 1fr;
+}
+
+html.is-phone .shop-jump {
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+  gap: 0.5rem;
+}
+
+html.is-phone .shop-jump button {
+  flex: 0 0 auto;
+  min-height: 2.7rem;
+}
+
+html.is-phone .product {
+  gap: 0.5rem;
+  padding: 0.45rem 0.45rem 0.65rem;
+  border: 1px solid rgba(198, 164, 106, 0.28);
+  background: rgba(16, 19, 26, 0.88);
+}
+
+html.is-phone .product-media {
+  aspect-ratio: 1 / 1;
+  border: 0;
+  background: #f3eee6;
+}
+
+html.is-phone .product-media img {
+  object-fit: contain;
+  padding: 0.4rem;
+  filter: none;
+}
+
+html.is-phone .product-media::after {
+  display: none;
+}
+
+html.is-phone .product-name {
+  font-size: 0.92rem;
+  line-height: 1.25;
+  -webkit-line-clamp: 3;
+}
+
+html.is-phone .product-price {
+  font-size: 0.95rem;
+}
+
+html.is-phone .hero-split {
+  grid-template-columns: 1fr;
+}
+
+html.is-phone .hero-frame {
+  min-height: 22rem;
+  order: -1;
+}
+
+html.is-phone .cat-strip {
+  grid-template-columns: repeat(2, 1fr);
 }

@@ -5,7 +5,7 @@ export function isAppleSafari(): boolean {
   const vendor = navigator.vendor || ''
 
   // In-app / alternate browsers (must show gate)
-  if (/MicroMessenger|Weibo|QQ\//i.test(ua)) return false
+  if (/MicroMessenger|Weibo|QQ\/|Telegram|TgWebView/i.test(ua)) return false
   if (
     /CriOS|FxiOS|EdgiOS|OPiOS|DuckDuckGo|YaBrowser|SamsungBrowser|Instagram|FBAN|FBAV|Line\//i.test(
       ua,

@@ -136,7 +136,7 @@ const en = {
   safariGateCopyHint: 'Link copied — paste it in Safari to continue.',
   updateMarkKicker: 'Update note',
   updateMarkBody:
-    'Updated 2026-12-24: new black-gold boutique design. Shop now shows 2264 pieces with prices, including 30 newly added items.',
+    'Updated 2026-12-24: phone shop now uses larger 2-column product cards with clearer names and prices.',
 }
 
 /** Partial overrides; missing keys fall back to English in runtime + we fill major locales fully below */
@@ -262,7 +262,7 @@ const packs = {
     safariGateBtn: '使用 Safari 浏览器打开',
     safariGateCopyHint: '链接已复制 — 请粘贴到 Safari 中打开。',
     updateMarkKicker: '更新备注',
-    updateMarkBody: '2026-12-24 已更新：全新黑金网页版本；商店现为 2264 件并附上价钱，其中新补 30 件。',
+    updateMarkBody: '2026-12-24 已更新：手机商店改成更大的两列商品卡，名称和价钱更清楚。',
   },
   'zh-TW': {
     ageEnterTitle: '敢進來嗎',
@@ -385,7 +385,7 @@ const packs = {
     safariGateBtn: '使用 Safari 瀏覽器打開',
     safariGateCopyHint: '連結已複製 — 請貼到 Safari 中打開。',
     updateMarkKicker: '更新備註',
-    updateMarkBody: '2026-12-24 已更新：全新黑金網頁版本；商店現為 2264 件並附上價錢，其中新補 30 件。',
+    updateMarkBody: '2026-12-24 已更新：手機商店改成更大的兩列商品卡，名稱和價錢更清楚。',
   },
   ja: {
     ageEnterTitle: '敢えて入るなら',
@@ -741,7 +741,7 @@ const packs = {
     safariGateCopyHint: 'Pautan disalin — tampal dalam Safari untuk teruskan.',
     updateMarkKicker: 'Nota kemas kini',
     updateMarkBody:
-      'Dikemas kini 2026-12-24: reka bentuk butik hitam-emas baharu. Kedai kini 2264 item dengan harga, termasuk 30 item baharu.',
+      'Dikemas kini 2026-12-24: kedai telefon kini guna kad produk 2 lajur yang lebih besar, nama dan harga lebih jelas.',
   },
 }
 

@@ -9,7 +9,17 @@
     />
     <meta name="format-detection" content="telephone=no" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
-    <title>SIREN — 已更新 2026-12-24</title>
+    <script>
+      (function () {
+        try {
+          var shortSide = Math.min(screen.width || 0, screen.height || 0);
+          if (shortSide > 0 && shortSide <= 540) {
+            document.documentElement.classList.add('is-phone');
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <title>SIREN — 已更新手机商品展示 2026-12-24</title>
     <meta
       name="description"
       content="SIREN — a fashion-forward adult boutique. Intimate essentials designed to feel as good as they look."

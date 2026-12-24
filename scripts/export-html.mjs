@@ -157,7 +157,7 @@ html = html.replace(
 html = html.replace(
   '<head>',
   `<head>
-    <!-- 更新备注：2026-12-24 已更新。全新黑金网页版本；商店现为 2264 件并附上价钱，其中新补 30 件。 -->`,
+    <!-- 更新备注：2026-12-24 已更新。手机商店改成更大的两列商品卡，名称和价钱更清楚。 -->`,
 )
 
 if (!existsSync(desktop)) mkdirSync(desktop, { recursive: true })

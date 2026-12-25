@@ -154,6 +154,11 @@ html = html.replace(
   /<title>[^<]*<\/title>/,
   '<title>SIREN — 新版本 HTML 2026-12-25</title>',
 )
+html = html.replace(
+  '<body>',
+  `<body>
+    <div id="siren-html-version" style="position:sticky;top:0;z-index:9999;padding:10px 14px;background:#c6a46a;color:#14110c;font:600 14px/1.4 sans-serif;text-align:center;">新版本 · 2026-12-25 · Safari 半透明 · 店铺主题文案</div>`,
+)
 
 if (!existsSync(desktop)) mkdirSync(desktop, { recursive: true })
 writeFileSync(outPath, html, 'utf8')
@@ -162,9 +167,12 @@ const datedName = 'SIREN-新版本-2026-12-25.html'
 const datedPath = join(desktop, datedName)
 writeFileSync(datedPath, html, 'utf8')
 
+const namedPath = join(desktop, 'SIREN情趣用品.html')
+writeFileSync(namedPath, html, 'utf8')
+
 // Also keep a copy in project for convenience
 const projectCopy = join(root, outName)
 writeFileSync(projectCopy, html, 'utf8')
 
 const mb = (statSync(outPath).size / (1024 * 1024)).toFixed(2)
-console.log(`\nDone.\n  Desktop: ${outPath}\n  Dated: ${datedPath}\n  Size: ${mb} MB\n  Double-click to open. Product photos load from the web when online.`)
+console.log(`\nDone.\n  Desktop: ${outPath}\n  Dated: ${datedPath}\n  Named: ${namedPath}\n  Size: ${mb} MB\n  Double-click to open. Product photos load from the web when online.`)

@@ -154,16 +154,6 @@ html = html.replace(
   /<title>[^<]*<\/title>/,
   '<title>SIREN — 新版本 HTML 2026-12-25</title>',
 )
-html = html.replace(
-  '<head>',
-  `<head>
-    <!-- 新版本标记：2026-12-25。全部语言按 IP 显示，包括开场商品广告页。 -->`,
-)
-html = html.replace(
-  '<body>',
-  `<body>
-    <div id="siren-html-version" style="position:sticky;top:0;z-index:9999;padding:10px 14px;background:#c6a46a;color:#14110c;font:600 14px/1.4 sans-serif;text-align:center;">新版本 · 2026-12-25 · 语言跟随 IP · 开场广告页同步</div>`,
-)
 
 if (!existsSync(desktop)) mkdirSync(desktop, { recursive: true })
 writeFileSync(outPath, html, 'utf8')

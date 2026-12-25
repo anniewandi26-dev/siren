@@ -125,7 +125,7 @@ export const MESSAGES: Record<LocaleCode, Record<MessageKey, string>> = {
     "safariGateBtn": "Open with Safari",
     "safariGateCopyHint": "Link copied — paste it in Safari to continue.",
     "updateMarkKicker": "Update note",
-    "updateMarkBody": "New version 2026-12-24: language follows your IP, including the opening product slides."
+    "updateMarkBody": "New version 2026-12-25: language follows your IP, including the opening product slides."
   },
   "zh-CN": {
     "ageEnterTitle": "敢进来吗",
@@ -248,7 +248,7 @@ export const MESSAGES: Record<LocaleCode, Record<MessageKey, string>> = {
     "safariGateBtn": "使用 Safari 浏览器打开",
     "safariGateCopyHint": "链接已复制 — 请粘贴到 Safari 中打开。",
     "updateMarkKicker": "更新备注",
-    "updateMarkBody": "新版本 2026-12-24：全部语言按 IP 显示，包括开场商品广告页。"
+    "updateMarkBody": "新版本 2026-12-25：全部语言按 IP 显示，包括开场商品广告页。"
   },
   "zh-TW": {
     "ageEnterTitle": "敢進來嗎",
@@ -371,7 +371,7 @@ export const MESSAGES: Record<LocaleCode, Record<MessageKey, string>> = {
     "safariGateBtn": "使用 Safari 瀏覽器打開",
     "safariGateCopyHint": "連結已複製 — 請貼到 Safari 中打開。",
     "updateMarkKicker": "更新備註",
-    "updateMarkBody": "新版本 2026-12-24：全部語言按 IP 顯示，包括開場商品廣告頁。"
+    "updateMarkBody": "新版本 2026-12-25：全部語言按 IP 顯示，包括開場商品廣告頁。"
   },
   "ja": {
     "ageEnterTitle": "敢えて入るなら",
@@ -724,7 +724,7 @@ export const MESSAGES: Record<LocaleCode, Record<MessageKey, string>> = {
     "safariGateBtn": "Buka dengan Safari",
     "safariGateCopyHint": "Pautan disalin — tampal dalam Safari untuk teruskan.",
     "updateMarkKicker": "Nota kemas kini",
-    "updateMarkBody": "Versi baharu 2026-12-24: semua bahasa ikut IP, termasuk slaid iklan produk pembukaan."
+    "updateMarkBody": "Versi baharu 2026-12-25: semua bahasa ikut IP, termasuk slaid iklan produk pembukaan."
   },
   "es": {
     "ageEnterTitle": "Enter if you dare",
@@ -847,7 +847,7 @@ export const MESSAGES: Record<LocaleCode, Record<MessageKey, string>> = {
     "safariGateBtn": "Open with Safari",
     "safariGateCopyHint": "Link copied — paste it in Safari to continue.",
     "updateMarkKicker": "Update note",
-    "updateMarkBody": "New version 2026-12-24: language follows your IP, including the opening product slides."
+    "updateMarkBody": "New version 2026-12-25: language follows your IP, including the opening product slides."
   },
   "fr": {
     "ageEnterTitle": "Enter if you dare",
@@ -970,7 +970,7 @@ export const MESSAGES: Record<LocaleCode, Record<MessageKey, string>> = {
     "safariGateBtn": "Open with Safari",
     "safariGateCopyHint": "Link copied — paste it in Safari to continue.",
     "updateMarkKicker": "Update note",
-    "updateMarkBody": "New version 2026-12-24: language follows your IP, including the opening product slides."
+    "updateMarkBody": "New version 2026-12-25: language follows your IP, including the opening product slides."
   },
   "de": {
     "ageEnterTitle": "Enter if you dare",
@@ -1093,7 +1093,7 @@ export const MESSAGES: Record<LocaleCode, Record<MessageKey, string>> = {
     "safariGateBtn": "Open with Safari",
     "safariGateCopyHint": "Link copied — paste it in Safari to continue.",
     "updateMarkKicker": "Update note",
-    "updateMarkBody": "New version 2026-12-24: language follows your IP, including the opening product slides."
+    "updateMarkBody": "New version 2026-12-25: language follows your IP, including the opening product slides."
   },
   "it": {
     "ageEnterTitle": "Enter if you dare",
@@ -1216,7 +1216,7 @@ export const MESSAGES: Record<LocaleCode, Record<MessageKey, string>> = {
     "safariGateBtn": "Open with Safari",
     "safariGateCopyHint": "Link copied — paste it in Safari to continue.",
     "updateMarkKicker": "Update note",
-    "updateMarkBody": "New version 2026-12-24: language follows your IP, including the opening product slides."
+    "updateMarkBody": "New version 2026-12-25: language follows your IP, including the opening product slides."
   },
   "pt": {
     "ageEnterTitle": "Enter if you dare",
@@ -1339,7 +1339,7 @@ export const MESSAGES: Record<LocaleCode, Record<MessageKey, string>> = {
     "safariGateBtn": "Open with Safari",
     "safariGateCopyHint": "Link copied — paste it in Safari to continue.",
     "updateMarkKicker": "Update note",
-    "updateMarkBody": "New version 2026-12-24: language follows your IP, including the opening product slides."
+    "updateMarkBody": "New version 2026-12-25: language follows your IP, including the opening product slides."
   },
   "pt-BR": {
     "ageEnterTitle": "Enter if you dare",
@@ -1462,7 +1462,7 @@ export const MESSAGES: Record<LocaleCode, Record<MessageKey, string>> = {
     "safariGateBtn": "Open with Safari",
     "safariGateCopyHint": "Link copied — paste it in Safari to continue.",
     "updateMarkKicker": "Update note",
-    "updateMarkBody": "New version 2026-12-24: language follows your IP, including the opening product slides."
+    "updateMarkBody": "New version 2026-12-25: language follows your IP, including the opening product slides."
   },
   "ru": {
     "ageEnterTitle": "Enter if you dare",
@@ -1585,7 +1585,7 @@ export const MESSAGES: Record<LocaleCode, Record<MessageKey, string>> = {
     "safariGateBtn": "Open with Safari",
     "safariGateCopyHint": "Link copied — paste it in Safari to continue.",
     "updateMarkKicker": "Update note",
-    "updateMarkBody": "New version 2026-12-24: language follows your IP, including the opening product slides."
+    "updateMarkBody": "New version 2026-12-25: language follows your IP, including the opening product slides."
   },
   "ar": {
     "ageEnterTitle": "Enter if you dare",
@@ -1708,7 +1708,7 @@ export const MESSAGES: Record<LocaleCode, Record<MessageKey, string>> = {
     "safariGateBtn": "Open with Safari",
     "safariGateCopyHint": "Link copied — paste it in Safari to continue.",
     "updateMarkKicker": "Update note",
-    "updateMarkBody": "New version 2026-12-24: language follows your IP, including the opening product slides."
+    "updateMarkBody": "New version 2026-12-25: language follows your IP, including the opening product slides."
   },
   "hi": {
     "ageEnterTitle": "Enter if you dare",
@@ -1831,7 +1831,7 @@ export const MESSAGES: Record<LocaleCode, Record<MessageKey, string>> = {
     "safariGateBtn": "Open with Safari",
     "safariGateCopyHint": "Link copied — paste it in Safari to continue.",
     "updateMarkKicker": "Update note",
-    "updateMarkBody": "New version 2026-12-24: language follows your IP, including the opening product slides."
+    "updateMarkBody": "New version 2026-12-25: language follows your IP, including the opening product slides."
   },
   "th": {
     "ageEnterTitle": "Enter if you dare",
@@ -1954,7 +1954,7 @@ export const MESSAGES: Record<LocaleCode, Record<MessageKey, string>> = {
     "safariGateBtn": "Open with Safari",
     "safariGateCopyHint": "Link copied — paste it in Safari to continue.",
     "updateMarkKicker": "Update note",
-    "updateMarkBody": "New version 2026-12-24: language follows your IP, including the opening product slides."
+    "updateMarkBody": "New version 2026-12-25: language follows your IP, including the opening product slides."
   },
   "vi": {
     "ageEnterTitle": "Enter if you dare",
@@ -2077,7 +2077,7 @@ export const MESSAGES: Record<LocaleCode, Record<MessageKey, string>> = {
     "safariGateBtn": "Open with Safari",
     "safariGateCopyHint": "Link copied — paste it in Safari to continue.",
     "updateMarkKicker": "Update note",
-    "updateMarkBody": "New version 2026-12-24: language follows your IP, including the opening product slides."
+    "updateMarkBody": "New version 2026-12-25: language follows your IP, including the opening product slides."
   },
   "id": {
     "ageEnterTitle": "Enter if you dare",
@@ -2200,7 +2200,7 @@ export const MESSAGES: Record<LocaleCode, Record<MessageKey, string>> = {
     "safariGateBtn": "Open with Safari",
     "safariGateCopyHint": "Link copied — paste it in Safari to continue.",
     "updateMarkKicker": "Update note",
-    "updateMarkBody": "New version 2026-12-24: language follows your IP, including the opening product slides."
+    "updateMarkBody": "New version 2026-12-25: language follows your IP, including the opening product slides."
   },
   "tr": {
     "ageEnterTitle": "Enter if you dare",
@@ -2323,7 +2323,7 @@ export const MESSAGES: Record<LocaleCode, Record<MessageKey, string>> = {
     "safariGateBtn": "Open with Safari",
     "safariGateCopyHint": "Link copied — paste it in Safari to continue.",
     "updateMarkKicker": "Update note",
-    "updateMarkBody": "New version 2026-12-24: language follows your IP, including the opening product slides."
+    "updateMarkBody": "New version 2026-12-25: language follows your IP, including the opening product slides."
   },
   "pl": {
     "ageEnterTitle": "Enter if you dare",
@@ -2446,7 +2446,7 @@ export const MESSAGES: Record<LocaleCode, Record<MessageKey, string>> = {
     "safariGateBtn": "Open with Safari",
     "safariGateCopyHint": "Link copied — paste it in Safari to continue.",
     "updateMarkKicker": "Update note",
-    "updateMarkBody": "New version 2026-12-24: language follows your IP, including the opening product slides."
+    "updateMarkBody": "New version 2026-12-25: language follows your IP, including the opening product slides."
   },
   "nl": {
     "ageEnterTitle": "Enter if you dare",
@@ -2569,7 +2569,7 @@ export const MESSAGES: Record<LocaleCode, Record<MessageKey, string>> = {
     "safariGateBtn": "Open with Safari",
     "safariGateCopyHint": "Link copied — paste it in Safari to continue.",
     "updateMarkKicker": "Update note",
-    "updateMarkBody": "New version 2026-12-24: language follows your IP, including the opening product slides."
+    "updateMarkBody": "New version 2026-12-25: language follows your IP, including the opening product slides."
   },
   "sv": {
     "ageEnterTitle": "Enter if you dare",
@@ -2692,7 +2692,7 @@ export const MESSAGES: Record<LocaleCode, Record<MessageKey, string>> = {
     "safariGateBtn": "Open with Safari",
     "safariGateCopyHint": "Link copied — paste it in Safari to continue.",
     "updateMarkKicker": "Update note",
-    "updateMarkBody": "New version 2026-12-24: language follows your IP, including the opening product slides."
+    "updateMarkBody": "New version 2026-12-25: language follows your IP, including the opening product slides."
   },
   "da": {
     "ageEnterTitle": "Enter if you dare",
@@ -2815,7 +2815,7 @@ export const MESSAGES: Record<LocaleCode, Record<MessageKey, string>> = {
     "safariGateBtn": "Open with Safari",
     "safariGateCopyHint": "Link copied — paste it in Safari to continue.",
     "updateMarkKicker": "Update note",
-    "updateMarkBody": "New version 2026-12-24: language follows your IP, including the opening product slides."
+    "updateMarkBody": "New version 2026-12-25: language follows your IP, including the opening product slides."
   },
   "fi": {
     "ageEnterTitle": "Enter if you dare",
@@ -2938,7 +2938,7 @@ export const MESSAGES: Record<LocaleCode, Record<MessageKey, string>> = {
     "safariGateBtn": "Open with Safari",
     "safariGateCopyHint": "Link copied — paste it in Safari to continue.",
     "updateMarkKicker": "Update note",
-    "updateMarkBody": "New version 2026-12-24: language follows your IP, including the opening product slides."
+    "updateMarkBody": "New version 2026-12-25: language follows your IP, including the opening product slides."
   },
   "no": {
     "ageEnterTitle": "Enter if you dare",
@@ -3061,7 +3061,7 @@ export const MESSAGES: Record<LocaleCode, Record<MessageKey, string>> = {
     "safariGateBtn": "Open with Safari",
     "safariGateCopyHint": "Link copied — paste it in Safari to continue.",
     "updateMarkKicker": "Update note",
-    "updateMarkBody": "New version 2026-12-24: language follows your IP, including the opening product slides."
+    "updateMarkBody": "New version 2026-12-25: language follows your IP, including the opening product slides."
   },
   "cs": {
     "ageEnterTitle": "Enter if you dare",
@@ -3184,7 +3184,7 @@ export const MESSAGES: Record<LocaleCode, Record<MessageKey, string>> = {
     "safariGateBtn": "Open with Safari",
     "safariGateCopyHint": "Link copied — paste it in Safari to continue.",
     "updateMarkKicker": "Update note",
-    "updateMarkBody": "New version 2026-12-24: language follows your IP, including the opening product slides."
+    "updateMarkBody": "New version 2026-12-25: language follows your IP, including the opening product slides."
   },
   "el": {
     "ageEnterTitle": "Enter if you dare",
@@ -3307,7 +3307,7 @@ export const MESSAGES: Record<LocaleCode, Record<MessageKey, string>> = {
     "safariGateBtn": "Open with Safari",
     "safariGateCopyHint": "Link copied — paste it in Safari to continue.",
     "updateMarkKicker": "Update note",
-    "updateMarkBody": "New version 2026-12-24: language follows your IP, including the opening product slides."
+    "updateMarkBody": "New version 2026-12-25: language follows your IP, including the opening product slides."
   },
   "he": {
     "ageEnterTitle": "Enter if you dare",
@@ -3430,7 +3430,7 @@ export const MESSAGES: Record<LocaleCode, Record<MessageKey, string>> = {
     "safariGateBtn": "Open with Safari",
     "safariGateCopyHint": "Link copied — paste it in Safari to continue.",
     "updateMarkKicker": "Update note",
-    "updateMarkBody": "New version 2026-12-24: language follows your IP, including the opening product slides."
+    "updateMarkBody": "New version 2026-12-25: language follows your IP, including the opening product slides."
   },
   "hu": {
     "ageEnterTitle": "Enter if you dare",
@@ -3553,7 +3553,7 @@ export const MESSAGES: Record<LocaleCode, Record<MessageKey, string>> = {
     "safariGateBtn": "Open with Safari",
     "safariGateCopyHint": "Link copied — paste it in Safari to continue.",
     "updateMarkKicker": "Update note",
-    "updateMarkBody": "New version 2026-12-24: language follows your IP, including the opening product slides."
+    "updateMarkBody": "New version 2026-12-25: language follows your IP, including the opening product slides."
   },
   "ro": {
     "ageEnterTitle": "Enter if you dare",
@@ -3676,7 +3676,7 @@ export const MESSAGES: Record<LocaleCode, Record<MessageKey, string>> = {
     "safariGateBtn": "Open with Safari",
     "safariGateCopyHint": "Link copied — paste it in Safari to continue.",
     "updateMarkKicker": "Update note",
-    "updateMarkBody": "New version 2026-12-24: language follows your IP, including the opening product slides."
+    "updateMarkBody": "New version 2026-12-25: language follows your IP, including the opening product slides."
   },
   "uk": {
     "ageEnterTitle": "Enter if you dare",
@@ -3799,7 +3799,7 @@ export const MESSAGES: Record<LocaleCode, Record<MessageKey, string>> = {
     "safariGateBtn": "Open with Safari",
     "safariGateCopyHint": "Link copied — paste it in Safari to continue.",
     "updateMarkKicker": "Update note",
-    "updateMarkBody": "New version 2026-12-24: language follows your IP, including the opening product slides."
+    "updateMarkBody": "New version 2026-12-25: language follows your IP, including the opening product slides."
   },
   "bn": {
     "ageEnterTitle": "Enter if you dare",
@@ -3922,7 +3922,7 @@ export const MESSAGES: Record<LocaleCode, Record<MessageKey, string>> = {
     "safariGateBtn": "Open with Safari",
     "safariGateCopyHint": "Link copied — paste it in Safari to continue.",
     "updateMarkKicker": "Update note",
-    "updateMarkBody": "New version 2026-12-24: language follows your IP, including the opening product slides."
+    "updateMarkBody": "New version 2026-12-25: language follows your IP, including the opening product slides."
   },
   "tl": {
     "ageEnterTitle": "Enter if you dare",
@@ -4045,7 +4045,7 @@ export const MESSAGES: Record<LocaleCode, Record<MessageKey, string>> = {
     "safariGateBtn": "Open with Safari",
     "safariGateCopyHint": "Link copied — paste it in Safari to continue.",
     "updateMarkKicker": "Update note",
-    "updateMarkBody": "New version 2026-12-24: language follows your IP, including the opening product slides."
+    "updateMarkBody": "New version 2026-12-25: language follows your IP, including the opening product slides."
   },
   "fa": {
     "ageEnterTitle": "Enter if you dare",
@@ -4168,7 +4168,7 @@ export const MESSAGES: Record<LocaleCode, Record<MessageKey, string>> = {
     "safariGateBtn": "Open with Safari",
     "safariGateCopyHint": "Link copied — paste it in Safari to continue.",
     "updateMarkKicker": "Update note",
-    "updateMarkBody": "New version 2026-12-24: language follows your IP, including the opening product slides."
+    "updateMarkBody": "New version 2026-12-25: language follows your IP, including the opening product slides."
   },
   "ur": {
     "ageEnterTitle": "Enter if you dare",
@@ -4291,7 +4291,7 @@ export const MESSAGES: Record<LocaleCode, Record<MessageKey, string>> = {
     "safariGateBtn": "Open with Safari",
     "safariGateCopyHint": "Link copied — paste it in Safari to continue.",
     "updateMarkKicker": "Update note",
-    "updateMarkBody": "New version 2026-12-24: language follows your IP, including the opening product slides."
+    "updateMarkBody": "New version 2026-12-25: language follows your IP, including the opening product slides."
   },
   "sw": {
     "ageEnterTitle": "Enter if you dare",
@@ -4414,7 +4414,7 @@ export const MESSAGES: Record<LocaleCode, Record<MessageKey, string>> = {
     "safariGateBtn": "Open with Safari",
     "safariGateCopyHint": "Link copied — paste it in Safari to continue.",
     "updateMarkKicker": "Update note",
-    "updateMarkBody": "New version 2026-12-24: language follows your IP, including the opening product slides."
+    "updateMarkBody": "New version 2026-12-25: language follows your IP, including the opening product slides."
   }
 } as Record<LocaleCode, Record<MessageKey, string>>
 

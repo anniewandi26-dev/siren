@@ -136,7 +136,7 @@ const en = {
   safariGateCopyHint: 'Link copied — paste it in Safari to continue.',
   updateMarkKicker: 'Update note',
   updateMarkBody:
-    'New version 2026-12-24: language follows your IP, including the opening product slides.',
+    'New version 2026-12-25: language follows your IP, including the opening product slides.',
 }
 
 /** Partial overrides; missing keys fall back to English in runtime + we fill major locales fully below */
@@ -262,7 +262,7 @@ const packs = {
     safariGateBtn: '使用 Safari 浏览器打开',
     safariGateCopyHint: '链接已复制 — 请粘贴到 Safari 中打开。',
     updateMarkKicker: '更新备注',
-    updateMarkBody: '新版本 2026-12-24：全部语言按 IP 显示，包括开场商品广告页。',
+    updateMarkBody: '新版本 2026-12-25：全部语言按 IP 显示，包括开场商品广告页。',
   },
   'zh-TW': {
     ageEnterTitle: '敢進來嗎',
@@ -385,7 +385,7 @@ const packs = {
     safariGateBtn: '使用 Safari 瀏覽器打開',
     safariGateCopyHint: '連結已複製 — 請貼到 Safari 中打開。',
     updateMarkKicker: '更新備註',
-    updateMarkBody: '新版本 2026-12-24：全部語言按 IP 顯示，包括開場商品廣告頁。',
+    updateMarkBody: '新版本 2026-12-25：全部語言按 IP 顯示，包括開場商品廣告頁。',
   },
   ja: {
     ageEnterTitle: '敢えて入るなら',
@@ -741,7 +741,7 @@ const packs = {
     safariGateCopyHint: 'Pautan disalin — tampal dalam Safari untuk teruskan.',
     updateMarkKicker: 'Nota kemas kini',
     updateMarkBody:
-      'Versi baharu 2026-12-24: semua bahasa ikut IP, termasuk slaid iklan produk pembukaan.',
+      'Versi baharu 2026-12-25: semua bahasa ikut IP, termasuk slaid iklan produk pembukaan.',
   },
 }
 

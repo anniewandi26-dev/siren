@@ -152,25 +152,29 @@ if (html.includes('<div id="root"></div>')) {
 // Friendlier title for the shareable file
 html = html.replace(
   /<title>[^<]*<\/title>/,
-  '<title>SIREN — 新版本 HTML 2026-12-24</title>',
+  '<title>SIREN — 新版本 HTML 2026-12-25</title>',
 )
 html = html.replace(
   '<head>',
   `<head>
-    <!-- 新版本标记：2026-12-24。全部语言按 IP 显示，包括开场商品广告页。 -->`,
+    <!-- 新版本标记：2026-12-25。全部语言按 IP 显示，包括开场商品广告页。 -->`,
 )
 html = html.replace(
   '<body>',
   `<body>
-    <div id="siren-html-version" style="position:sticky;top:0;z-index:9999;padding:10px 14px;background:#c6a46a;color:#14110c;font:600 14px/1.4 sans-serif;text-align:center;">新版本 · 2026-12-24 · 语言跟随 IP · 开场广告页同步</div>`,
+    <div id="siren-html-version" style="position:sticky;top:0;z-index:9999;padding:10px 14px;background:#c6a46a;color:#14110c;font:600 14px/1.4 sans-serif;text-align:center;">新版本 · 2026-12-25 · 语言跟随 IP · 开场广告页同步</div>`,
 )
 
 if (!existsSync(desktop)) mkdirSync(desktop, { recursive: true })
 writeFileSync(outPath, html, 'utf8')
+
+const datedName = 'SIREN-新版本-2026-12-25.html'
+const datedPath = join(desktop, datedName)
+writeFileSync(datedPath, html, 'utf8')
 
 // Also keep a copy in project for convenience
 const projectCopy = join(root, outName)
 writeFileSync(projectCopy, html, 'utf8')
 
 const mb = (statSync(outPath).size / (1024 * 1024)).toFixed(2)
-console.log(`\nDone.\n  Desktop: ${outPath}\n  Size: ${mb} MB\n  Double-click to open. Product photos load from the web when online.`)
+console.log(`\nDone.\n  Desktop: ${outPath}\n  Dated: ${datedPath}\n  Size: ${mb} MB\n  Double-click to open. Product photos load from the web when online.`)
